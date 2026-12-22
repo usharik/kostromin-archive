@@ -93,11 +93,17 @@
 - ["Солнечный зайчик-2009" в передаче "Нефальшивою струною". Гость - Александр Костромин. Запорожье.](texts/talks/2009-12-20_uTJa6pA8s94_solnechnyy-zaychik-2009-v-peredache-nefalshivoyu-strunoyu-go.md): 2009-12-20
 - [Александр Костромин - концерт в ЦАП (14.10.2010)](texts/talks/2010-10-14_z2jJuGogZkQ_aleksandr-kostromin-kontsert-v-tsap-14-10-2010.md): 2010-10-14
 - [Александр Костромин на Теоретических чтениях в ЦАП 23.11.12](texts/talks/2012-11-23_ikRY6g4I8no_aleksandr-kostromin-na-teoreticheskih-chteniyah-v-tsap-23-11.md): 2012-11-23
+- [Вита Левинсон. 28.11.2014. ЦАП. 1-е отделение](texts/talks/2014-11-28_IqZQ2wWY4uk_vita-levinson-28-11-2014-tsap-1-e-otdelenie.md): 2014-11-28
+- [Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение](texts/talks/2014-11-28_uc48ZSvnYoc_vita-levinson-28-11-2014-tsap-2-e-otdelenie.md): 2014-11-28
 - [Зимородок-2015. Миниконцерт Александра Костромина](texts/talks/2015-02-07_W-9D_mYdRJw_zimorodok-2015-minikontsert-aleksandra-kostromina.md): 2015-02-07
 - [Вита Левинсон, Александр Костромин. 02.06.2016. Гиперион. 2-е отделение](texts/talks/2016-06-02_eB9PZ0D7KFQ_vita-levinson-aleksandr-kostromin-02-06-2016-giperion-2-e-ot.md): 2016-06-02
 - [Вита Левинсон, Александр Костромин. 02.06.2016. Гиперион. 1-е отделение](texts/talks/2016-06-02_wNktT0VRm8s_vita-levinson-aleksandr-kostromin-02-06-2016-giperion-1-e-ot.md): 2016-06-02
+- [Вита Левинсон 02.11.2017. ЦАП 1 отделение](texts/talks/2017-11-02_57Qwbiz44n4_vita-levinson-02-11-2017-tsap-1-otdelenie.md): 2017-11-02
+- [Вита Левинсон 02.11.2017. ЦАП 2 отделение](texts/talks/2017-11-02_pet8DM-Vcfo_vita-levinson-02-11-2017-tsap-2-otdelenie.md): 2017-11-02
 - [XXX Зимородок-2018. Александр Костромин](texts/talks/2018-02-02_ZUY3pJ8kvi0_xxx-zimorodok-2018-aleksandr-kostromin.md): 2018-02-02
 - [XXX Зимородок-2018. Микрофонная практика](texts/talks/2018-02-03_CWabpPQ45DA_xxx-zimorodok-2018-mikrofonnaya-praktika.md): 2018-02-03
+- [Вита Левинсон в ЦАП (15.02.2019) - 2 отделение](texts/talks/2019-02-15_-oN_Rc-GvzU_vita-levinson-v-tsap-15-02-2019-2-otdelenie.md): 2019-02-15
+- [Вита Левинсон в ЦАП (15.02.2019) - 1 отделение](texts/talks/2019-02-15_7WRkoH-H2fg_vita-levinson-v-tsap-15-02-2019-1-otdelenie.md): 2019-02-15
 - [Александр Костромин. Что Такое Авторская Песня? Лекция, прочитанная в 1,5 классе ГШ 25 марта 2019 г.](texts/talks/2019-03-25_WTYXCo0qgRg_aleksandr-kostromin-chto-takoe-avtorskaya-pesnya-lektsiya-pr.md): 2019-03-25
 - [РЕКА-2019. Мини-концерт Костромина и Матюшина.](texts/talks/2019-10-07_TeaUblKBa-I_reka-2019-mini-kontsert-kostromina-i-matyushina.md): 2019-10-07
 - [Концерт Александра Костромина 27 мая 2021 г](texts/talks/2021-05-27_vUSPbfzhxdo_kontsert-aleksandra-kostromina-27-maya-2021-g.md): 2021-05-27
