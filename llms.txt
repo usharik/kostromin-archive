@@ -5,6 +5,7 @@
 ## Портрет
 - [Портрет: биография, манера, взгляды](persona/portrait.md)
 - [Песни в его исполнении](texts/repertoire.md)
+- [Статья на Бард-Вики и её версии](bard-wiki/README.md)
 
 ## Статьи и доклады
 - [Статьи Александра Костромина — gorodnit2.pdf](texts/articles/gorodnit2_stati-aleksandra-kostromina-gorodnit2-pdf.md)
@@ -85,14 +86,20 @@
 - [Второй класс. Теория. — yakusheva.pdf](texts/teaching/yakusheva_vtoroy-klass-teoriya-yakusheva-pdf.md)
 
 ## Интервью
+- [«Жизнь авторской песни». Светлый вечер с Александром Костроминым](texts/interviews/2017-04-20_radiovera-2017-04-20.md): 2017-04-20
+- [«Это был тихий взрыв…»: Александр Костромин о Михаиле Анчарове](texts/interviews/2019-04-01_revich-2019-04.md): 2019-04-01
+- [Разговор с Александром Костроминым](texts/interviews/2023-09-06_vm-2023.md): 2023-09-06
 - [Пойте душой: Александр Костромин — об авторской песне и бардовском движении](texts/interviews/2024-10-09_vm-2024-10-09.md): 2024-10-09
 
-## Расшифровки лекций и концертов
+## Расшифровки лекций, концертов и радиопередач
 - [«Антирежиссёрская» лекция А. Костромина](texts/talks/0000-00-00_antirezhisser_antirezhisserskaya-lektsiya-a-kostromina.md)
 - [Поминки по Александру Костромину (часть 2)](texts/talks/1951-09-13_DJShDlKTdqc_pominki-po-aleksandru-kostrominu-chast-2.md): 1951-09-13
 - ["Солнечный зайчик-2009" в передаче "Нефальшивою струною". Гость - Александр Костромин. Запорожье.](texts/talks/2009-12-20_uTJa6pA8s94_solnechnyy-zaychik-2009-v-peredache-nefalshivoyu-strunoyu-go.md): 2009-12-20
 - [Александр Костромин - концерт в ЦАП (14.10.2010)](texts/talks/2010-10-14_z2jJuGogZkQ_aleksandr-kostromin-kontsert-v-tsap-14-10-2010.md): 2010-10-14
 - [Александр Костромин на Теоретических чтениях в ЦАП 23.11.12](texts/talks/2012-11-23_ikRY6g4I8no_aleksandr-kostromin-na-teoreticheskih-chteniyah-v-tsap-23-11.md): 2012-11-23
+- [«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин](texts/talks/2013-11-22_echo-2013-11-22_avtorskaya-pesnya-na-ehe-moskvy-22-11-2013-igor-karimov-alek.md): 2013-11-22
+- [«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин](texts/talks/2014-01-17_echo-2014-01-17_avtorskaya-pesnya-na-ehe-moskvy-17-01-2014-igor-karimov-alek.md): 2014-01-17
+- [«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин](texts/talks/2014-08-15_echo-2014-08-15_avtorskaya-pesnya-na-ehe-moskvy-15-08-2014-igor-karimov-alek.md): 2014-08-15
 - [Вита Левинсон. 28.11.2014. ЦАП. 1-е отделение](texts/talks/2014-11-28_IqZQ2wWY4uk_vita-levinson-28-11-2014-tsap-1-e-otdelenie.md): 2014-11-28
 - [Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение](texts/talks/2014-11-28_uc48ZSvnYoc_vita-levinson-28-11-2014-tsap-2-e-otdelenie.md): 2014-11-28
 - [Зимородок-2015. Миниконцерт Александра Костромина](texts/talks/2015-02-07_W-9D_mYdRJw_zimorodok-2015-minikontsert-aleksandra-kostromina.md): 2015-02-07
@@ -134,6 +141,7 @@
 - [Nemo: форум КСП «Поиск» (веб-архив), тема «Зимородок–2017. Откуда берутся дети?...»](texts/about/2017-02-07_nemo_poisk-forum-4770.md): 2017-02-07
 - [Tatka: форум КСП «Поиск» (веб-архив), тема «Зимородок - 2018 Итоги»](texts/about/2018-02-09_tatka_poisk-forum-4909.md): 2018-02-09
 - [Александр Городницкий: стихотворение «Бригантина» с посвящением Александру Костромину; опубликовано им на форуме ЦАП 02.10.2023](texts/about/2023-10-01_aleksandr-gorodnitskiy_gorodnitsky-brigantina-2023-10-01.md): 2023-10-01
+- [Максим Кравчинский: заметка «Александр Городницкий в Торонто» на сайте автора](texts/about/2026-10-06_maksim-kravchinskiy_kravchinsky-2026-10-06.md): 2026-10-06
 - [Boris Felikson: форум ЦАП, ветка «В мире АП и культуры невосполнимая потеря»](texts/about/2026-10-07_boris-felikson_cap-forum-46668.md): 2026-10-07
 - [Максим 10-12: форум ЦАП, ветка «В мире АП и культуры невосполнимая потеря»](texts/about/2026-10-08_maksim-10-12_cap-forum-46674.md): 2026-10-08
 

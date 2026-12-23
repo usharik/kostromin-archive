@@ -220,7 +220,29 @@ def gorodnitsky_brigantine():
     }
 
 
-SOURCES = [cap_memorial_thread, vita_levinson_2016, ktirf_lj_2003, tiunov_interviews, poisk_forum,
+def kravchinsky_2026():
+    """Максим Кравчинский, историк жанра: заметка 06.10.2026. Сбор средств с реквизитами карты не берём."""
+    path = DATA / "about_cache" / "kravchinsky_toronto.html"
+    if not path.exists():
+        return
+    text = BeautifulSoup(path.read_text(encoding="utf-8"), "lxml").get_text(" ")
+    text = re.sub(r"\s+([,.])", r"\1", re.sub(r"\s+", " ", text))
+    a, b = text.find("На следующий день после его выступления в Торонто"), text.find("Желающие поддержать его семью")
+    c, d = text.find("Последний приют Александр Николаевич"), text.find("Смотрите запись его последнего")
+    if min(a, b, c, d) < 0:
+        return
+    yield {
+        "id": "kravchinsky-2026-10-06",
+        "author": "Максим Кравчинский",
+        "date": "2026-10-06",
+        "where": "заметка «Александр Городницкий в Торонто» на сайте автора",
+        "url": "https://www.kravchinsky.com/news/aleksandr-gorodniczkij-v-toronto/",
+        "kind": "воспоминание",
+        "text": f"{text[a:b].strip()}\n[…]\n{text[c:d].strip()}",
+    }
+
+
+SOURCES = [cap_memorial_thread, kravchinsky_2026, vita_levinson_2016, ktirf_lj_2003, tiunov_interviews, poisk_forum,
            gorodnitsky_brigantine]
 
 

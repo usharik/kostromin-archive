@@ -3,6 +3,7 @@ id: "talk-antirezhisser"
 type: "расшифровка"
 title: "«Антирежиссёрская» лекция А. Костромина"
 url: "https://www.ksp-msk.ru/page_568.html"
+channel: "сайт ЦАП (аудиофайл antirezhisser2.WMA)"
 complete: true
 transcription: "автоматическая (Gemini через agy), с разметкой говорящих; возможны ошибки"
 ---

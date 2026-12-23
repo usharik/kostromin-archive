@@ -8,7 +8,13 @@
   4. названия отдельных видео-песен на YouTube и аудио «Зимородка-2003»;
   5. поминутная разметка песен в описаниях видео на YouTube (у большинства записей «Споём вместе!»
      и концертов): по ней к исполнениям из программ и треклистов привязывается запись с нужной минутой,
-     а для концертов без программы — добавляются сами исполнения.
+     а для концертов без программы — добавляются сами исполнения;
+  6. радиопередачи «Авторская песня» на «Эхе Москвы» (расшифровки echo-*) — как п. 3, плюс песни,
+     которым он аккомпанировал в студии Городницкому;
+  7. сольный альбом «Синяя лодка» (2003) — список песен с bards.ru.
+
+Время начала песни, проверенное по звуку, лежит в data/video/time_fixes.json («видео:секунда» -> секунда)
+и заменяет время из разметки.
 
 У каждого исполнения, для которого нашлась запись, есть поле recording: ссылка на видео/аудио
 с нужного места (url), время (time), название записи (title), approx=True — если разметка помечена
@@ -142,10 +148,11 @@ def from_setlists() -> list[dict]:
     return out
 
 
-def from_transcripts(catalog: dict) -> list[dict]:
+def from_transcripts(catalog: dict, radio: bool = False) -> list[dict]:
+    """radio=False — видеозаписи, True — радиопередачи (echo-*): у них ссылка на mp3, без перехода к минуте."""
     out = []
     for path in sorted((DATA / "video" / "transcripts").glob("*.md")):
-        if path.stem in DUPLICATE_VIDEOS:
+        if path.stem in DUPLICATE_VIDEOS or path.stem.startswith("echo-") != radio:
             continue
         lines = path.read_text(encoding="utf-8").splitlines()
         title = lines[0].lstrip("# ").strip()
@@ -157,16 +164,21 @@ def from_transcripts(catalog: dict) -> list[dict]:
                 continue
             raw = m.group(4)
             performer = raw.rsplit(";", 1)[1] if ";" in raw else ""
+            role = "пел"
             if "костромин" not in performer.lower():
-                continue
+                # в студии Городницкому аккомпанировал он
+                if not (radio and "городницк" in performer.lower() and "запис" not in raw.lower()):
+                    continue
+                role = "аккомпанировал"
             sec = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + int(m.group(3))
             others = [x.strip() for x in re.split(r",| и |поют|поёт", performer)
                       if x.strip() and "остромин" not in x and x.strip().lower() not in ("зал", "")]
-            out.append({"raw": raw.rsplit(";", 1)[0], "source": "запись выступления", "role": "пел",
-                        "with": others, "event": title, "date": date,
-                        "url": f"https://www.youtube.com/watch?v={path.stem}&t={sec}s", "explicit_authors": False,
-                        "recording": {"url": f"https://www.youtube.com/watch?v={path.stem}&t={sec}s",
-                                      "time": hms(sec), "title": title, "approx": False}})
+            url = (next(l.strip() for l in lines[1:4] if l.startswith("http")) if radio
+                   else f"https://www.youtube.com/watch?v={path.stem}&t={sec}s")
+            out.append({"raw": raw.rsplit(";", 1)[0], "source": "радиопередача" if radio else "запись выступления",
+                        "role": role, "with": others, "event": title, "date": date, "url": url,
+                        "explicit_authors": False,
+                        "recording": {"url": url, "time": hms(sec), "title": title, "approx": False}})
     return out
 
 
@@ -193,6 +205,54 @@ def from_videos_and_audio(catalog: dict) -> list[dict]:
                     "recording": {"url": f"https://www.ksppoisk.ru/images/audio/{url}.mp3", "time": None,
                                   "title": f"«Зимородок-2003» — {ev} (аудио)", "approx": False}})
     return out
+
+
+ALBUM_URL = "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302"
+A = {"Г": "Александр Городницкий", "М": "Новелла Матвеева", "К": "Евгений Клячкин", "Ан": "Михаил Анчаров",
+     "Ад": "Юрий Аделунг", "Гал": "Александр Галич", "З": "Алла Зимина", "Ст": "Пётр Старчик"}
+ALBUM = [  # «Синяя лодка», студия «Остров», 2003: название, музыка, стихи (как на bards.ru)
+    ("Приглашение к плаванию", "Г", ""), ("Братья капитаны", "М", ""), ("Синее море", "М", ""),
+    ("Дельфиния", "М", ""), ("Синяя лодка", "Сергей Чистиков", "Белла Ахмадулина"),
+    ("Мелодия в ритме лодки", "К", ""), ("Острова в океане", "Г", ""), ("Моряк, покрепче вяжи узлы", "Г", ""),
+    ("Баллада об относительности возраста", "Ан", ""),
+    ("Песня об органисте, который в концерте Аллы Соленковой заполнял паузы, пока певица отдыхала", "Ан", ""),
+    ("Менуэт", "М", ""), ("Звук шагов", "Ан", ""), ("Только я пришёл из бани...", "Ад", ""), ("Карнавал", "Ад", ""),
+    ("Большая апрельская баллада", "Ан", ""), ("Мы пойдём за белыми грибами в лес...", "З", ""),
+    ("Романс Арлекина", "К", "Иосиф Бродский"), ("33-й трамвай", "Ст", "Александр Радковский"),
+    ("Григорий Саввич", "Ст", "Александр Радковский"), ("Донской монастырь", "Г", ""), ("Ночной дозор", "Гал", ""),
+    ("История о том, как Клим Петрович Коломийцев восстал против экономической помощи слаборазвитым странам",
+     "Гал", ""), ("Русские плачи", "Дмитрий Межевич", "Александр Галич"), ("Степной романс", "Ад", ""),
+    ("Ещё раз о чёрте", "Гал", "")]
+
+
+def from_album() -> list[dict]:
+    out = []
+    for n, (title, music, lyrics) in enumerate(ALBUM, 1):
+        music = A.get(music, music)
+        out.append({"title": title, "first_line": "", "music": [music], "lyrics": [lyrics or music], "note": "",
+                    "authors_source": "альбом", "source": "альбом «Синяя лодка» (bards.ru)", "role": "пел",
+                    "with": [], "event": f"сольный альбом «Синяя лодка» (студия «Остров»), дорожка {n}",
+                    "date": "2003", "url": ALBUM_URL})
+    return out
+
+
+def apply_time_fixes(perfs: list[dict]) -> int:
+    """Проверенное по звуку начало песни вместо времени из разметки или расшифровки."""
+    path = DATA / "video" / "time_fixes.json"
+    fixes = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    n = 0
+    for m in perfs:
+        rec = m.get("recording")
+        at = re.fullmatch(r"https://www\.youtube\.com/watch\?v=([\w-]{11})&t=(\d+)s", rec["url"]) if rec else None
+        sec = fixes.get(f"{at.group(1)}:{at.group(2)}") if at else None
+        if sec is None:
+            continue
+        url = f"https://www.youtube.com/watch?v={at.group(1)}&t={sec}s"
+        if m["url"] == rec["url"]:
+            m["url"] = url
+        m["recording"] = {**rec, "url": url, "time": hms(sec), "approx": False}
+        n += 1
+    return n
 
 
 # ---------- поминутная разметка в описаниях видео ----------
@@ -438,7 +498,8 @@ def main():
     print(f"  найдено по автосубтитрам: {by_subs}")
     transcribed = {p.stem for p in (DATA / "video" / "transcripts").glob("*.md")}
     from_desc, skipped = from_chapters(chapters, used, {m["date"] for m in structured if m["date"]}, transcribed)
-    loose = from_transcripts(catalog) + from_videos_and_audio(catalog) + from_desc
+    # радиопередачи — в конце, чтобы прежние пачки запросов к модели не менялись и брались из кэша
+    loose = from_transcripts(catalog) + from_videos_and_audio(catalog) + from_desc + from_transcripts(catalog, radio=True)
     print(f"исполнений: программы/треклисты {len(structured)} (из них с записью {len(used)}), "
           f"записи/видео/аудио {len(loose)} (из разметки описаний {len(from_desc)}; "
           f"пропущено строк разметки, где неясно, он ли пел: {skipped})")
@@ -464,6 +525,9 @@ def main():
         if p and p["is_song"]:
             loose_songs.append({**m, "title": p["title"], "first_line": p["first_line"], "music": p["music"],
                                 "lyrics": p["lyrics"], "note": "", "authors_source": "модель" if (p["music"] or p["lyrics"]) else ""})
+
+    loose_songs += from_album()
+    print(f"  уточнено начало песни по звуку: {apply_time_fixes(structured + loose_songs)}")
 
     # 3. сведение: ключ — первая строка, иначе название
     groups = defaultdict(list)

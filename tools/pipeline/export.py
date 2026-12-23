@@ -16,6 +16,7 @@ import sys
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import quote as quote_url
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -64,16 +65,19 @@ def yaml_value(v) -> str:
 NOT_IN_URL = r"(?<![\w/=%.#?&+-])"
 PHONE_RE = re.compile(NOT_IN_URL + r"(?:\+7|8)[\s-]?\(?(?:9\d\d|49[59])\)?[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}(?!\d)"
                       r"|" + NOT_IN_URL + r"\(?(?:9\d\d|49[59])\)[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}(?!\d)")
+# Номер, прочитанный вслух в эфире: «с номера 903 …» без восьмёрки и скобок
+SPOKEN_PHONE_RE = re.compile(r"(?<=номера )9\d\d[\s-]\d{3}[\s-]\d\d[\s-]\d\d(?!\d)")
 CARD_RE = re.compile(NOT_IN_URL + r"\d{4}[ -]\d{4}[ -]\d{4}[ -]\d{4}(?!\d)")
 PERSONAL_ACCOUNT_RE = re.compile(NOT_IN_URL + r"408(?:17|20)(?:\s?\d){15}(?!\d)")  # 20 цифр, слитно или с пробелами
 EMAIL_RE = re.compile(r"\b([A-Za-z0-9._%+-]+)@([A-Za-z0-9.-]+\.[a-z]{2,})\b")
-ORG_PHONE = re.compile(r"953[\s-]?73[\s-]?(?:07|22)")  # телефон ЦАПа
+ORG_PHONE = re.compile(r"953[\s-]?73[\s-]?(?:07|22)|985[\s-]?970[\s-]?45[\s-]?45")  # ЦАП; эфирный номер «Эха»
 ORG_EMAIL = re.compile(r"^(konkursap\d*|mdufap|sdap|p\d{4}|info|apksp|cap|lufparad)$")
 
 
 def redact(text: str) -> str:
     """Маскирует личные телефоны, номера карт, личные счета и личную почту; организационные — оставляет."""
     text = PHONE_RE.sub(lambda m: m.group(0) if ORG_PHONE.search(m.group(0)) else "[телефон скрыт]", text)
+    text = SPOKEN_PHONE_RE.sub("[телефон скрыт]", text)
     text = PERSONAL_ACCOUNT_RE.sub("[номер счёта скрыт]", text)
     text = CARD_RE.sub("[номер карты скрыт]", text)
     return EMAIL_RE.sub(lambda m: m.group(0) if ORG_EMAIL.match(m.group(1)) else "[email скрыт]", text)
@@ -221,11 +225,23 @@ def export_site(out: Path) -> list[dict]:
 
 # ---------- расшифровки лекций и концертов ----------
 
+def without_private(vid: str, line: str) -> str:
+    """Опускает сведения о частной жизни, оговорённые в эфире: замены перечислены в data/private_lines.json
+    (в архив этот файл не попадает) — [запись, начало строки, чем заменить]."""
+    path = DATA / "private_lines.json"
+    for v, start, new in json.loads(path.read_text(encoding="utf-8")) if path.exists() else []:
+        if v == vid and line.startswith(start):
+            return new + line[len(start):]
+    return line
+
+
 def talk_sources() -> list[Path]:
     """Для каждой записи — новая расшифровка (10-минутные фрагменты, сверка с записью), если она готова
     полностью; иначе пока прежняя (transcripts_v1). Прежние заменяются по мере готовности новых."""
     new = {p.stem: p for p in (DATA / "video" / "transcripts").glob("*.md")
-           if "ЧАСТИЧНО" not in p.read_text(encoding="utf-8")[:600]}
+           if "ЧАСТИЧНО" not in p.read_text(encoding="utf-8")[:600]
+           # радиопередачи — только после полной сверки с записью
+           and not (p.stem.startswith("echo-") and "сверено" in p.read_text(encoding="utf-8")[:600])}
     old = {p.stem: p for p in (DATA / "video" / "transcripts_v1").glob("*.md")}
     return [new.get(vid) or old[vid] for vid in sorted(set(new) | set(old))]
 
@@ -236,6 +252,8 @@ def export_talks(out: Path) -> list[dict]:
     for line in cat_file.read_text(encoding="utf-8").splitlines():
         v = json.loads(line)
         catalog[v["id"]] = v
+    for local in (DATA / "video" / "audio").glob("*.json"):  # записи не с YouTube: радиопередачи, аудио с сайта
+        catalog.setdefault(local.stem, json.loads(local.read_text(encoding="utf-8")))
     index = []
     for path in talk_sources():
         if path.stem in DUPLICATE_VIDEOS:
@@ -248,7 +266,7 @@ def export_talks(out: Path) -> list[dict]:
         partial = re.search(r"ЧАСТИЧНО: готово (\d+) из (\d+)", header)
         v = catalog.get(path.stem, {})
         uploaded = v.get("upload_date")
-        uploaded = f"{uploaded[:4]}-{uploaded[4:6]}-{uploaded[6:]}" if uploaded else None
+        uploaded = f"{uploaded[:4]}-{uploaded[4:6]}-{uploaded[6:]}" if len(uploaded or "") == 8 else None
         date = event_date(title) or event_date(v.get("description") or "")
         meta = {
             "id": f"talk-{path.stem}",
@@ -257,6 +275,7 @@ def export_talks(out: Path) -> list[dict]:
             "date": date,
             "url": url,
             "channel": v.get("channel"),
+            "page": v.get("page"),
             "uploaded": uploaded,
             "duration_min": round(v["duration"] / 60) if v.get("duration") else None,
             "complete": not partial,
@@ -267,7 +286,7 @@ def export_talks(out: Path) -> list[dict]:
         if partial:
             note += f"\n\n*Расшифровка не закончена: готово {partial.group(1)} из {partial.group(2)} фрагментов.*"
         out_path = out / "texts" / "talks" / f"{date or uploaded or '0000-00-00'}_{path.stem}_{slug(title)}.md"
-        transcript = "\n\n".join(l for l in lines[header_end:] if l.strip())
+        transcript = "\n\n".join(without_private(path.stem, l) for l in lines[header_end:] if l.strip())
         write_doc(out_path, meta, note + "\n\n" + transcript)
         index.append({**meta, "path": out_path.relative_to(out).as_posix()})
     return index
@@ -283,9 +302,9 @@ def export_interviews(out: Path) -> list[dict]:
     for line in path.read_text(encoding="utf-8").splitlines():
         r = json.loads(line)
         meta = {"id": f"interview-{r['id']}", "type": "интервью", "title": r["title"], "date": r["date"],
-                "where": r["where"], "url": r["url"]}
+                "date_note": r.get("date_note"), "where": r["where"], "url": r["url"]}
         file = out / "texts" / "interviews" / f"{r['date']}_{slug(r['id'], 40)}.md"
-        write_doc(file, meta, f"*{r['where']}, {r['date']}. Источник: <{r['url']}>*\n\n{paragraphs(r['text'])}")
+        write_doc(file, meta, f"*{r['where']}, {r.get('date_note') or r['date']}. Источник: <{r['url']}>*\n\n{paragraphs(r['text'])}")
         index.append({**meta, "path": file.relative_to(out).as_posix()})
     return index
 
@@ -338,7 +357,8 @@ def export_repertoire(out: Path):
              "Время взято из разметки в описаниях видео на YouTube, из расшифровок или найдено по первой строке "
              "песни в автосубтитрах YouTube. «≈» — время примерное (неуверенная разметка или поиск по субтитрам): "
              "песня может начинаться на минуту-полторы раньше или позже. "
-             "У концертов из треклистов форума указан номер трека и длительность в релизе.", "",
+             "У концертов из треклистов форума указан номер трека и длительность в релизе. "
+             "У радиопередач ссылка открывает запись целиком, время указано рядом.", "",
              f"Песен: {len(songs)}. Исполнений: {total} "
              f"(пел — {sum(s['sang'] for s in songs)}, аккомпанировал — {sum(s['accompanied'] for s in songs)}; "
              f"с записью — {sum(s.get('recorded', 0) for s in songs)}).", "",
@@ -373,6 +393,65 @@ def export_repertoire(out: Path):
     (out / "texts" / "repertoire.json").write_text(json.dumps(songs, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+# ---------- статья на Бард-Вики ----------
+
+WIKI_PAGE = "https://bard-wiki.net/wiki/" + quote_url("Костромин,_Александр_Николаевич")
+
+
+WIKI_NOTES = {  # версии, сохранённые без пояснения: что в них сделано (по сравнению текстов)
+    20252: "заполнены карточка и биография", 20255: "добавлена вводная строка", 20256: "указаны страна и город",
+    42958: "возвращены карточка и фотография", 42988: "рассказ о работе с Витой Левинсон, записи их концертов",
+    42992: "уточнено место рождения", 42993: "исправлена опечатка"}
+
+
+def export_wiki(out: Path):
+    """bard-wiki/: статья о нём на Бард-Вики и все её версии (scraper/bardwiki.py), подготовленная,
+    но ещё не сохранённая на вики правка (draft.wiki) и блоки исполнений для страниц песен."""
+    src = DATA / "bardwiki"
+    if not (src / "revisions.jsonl").exists():
+        return
+    dest = out / "bard-wiki"
+    if dest.exists():
+        shutil.rmtree(dest)
+    (dest / "versions").mkdir(parents=True)
+    revs = [json.loads(l) for l in (src / "revisions.jsonl").read_text(encoding="utf-8").splitlines()]
+    rows, prev = [], None
+    for r in revs:
+        if prev and r["text"] == prev["text"]:
+            continue  # переименование страницы: текст не менялся
+        name = f"{r['date'][:10]}_{r['revid']}.wiki"
+        (dest / "versions" / name).write_text(redact(r["text"]).rstrip() + "\n", encoding="utf-8")
+        note = r["comment"] or WIKI_NOTES.get(r["revid"]) or ("страница создана" if not prev else "")
+        diff = f"[что изменилось](https://bard-wiki.net/index.php?diff={r['revid']})" if prev else ""
+        rows.append(f"| {r['date'][:10]} | [{r['revid']}](versions/{name}) | {len(r['text'])} | "
+                    f"{note.replace('|', '/')} | [на вики](https://bard-wiki.net/index.php?oldid={r['revid']}) {diff} |")
+        prev = r
+    last = revs[-1]
+    (dest / "article.wiki").write_text(redact(last["text"]).rstrip() + "\n", encoding="utf-8")
+    draft = src / "draft.wiki"
+    pending = draft.exists() and draft.read_text(encoding="utf-8").strip() != last["text"].strip()
+    lines = ["# Статья об А. Н. Костромине на Бард-Вики", "",
+             f"[Костромин, Александр Николаевич]({WIKI_PAGE}) — страница в открытой энциклопедии авторской песни "
+             "[Бард-Вики](https://bard-wiki.net/). Здесь хранятся её текст в вики-разметке и все версии: "
+             "если вики окажется недоступна, статью можно будет восстановить.", "",
+             "| Файл | Что это |", "|---|---|",
+             f"| [article.wiki](article.wiki) | Опубликованный текст: версия {last['revid']} от {last['date'][:10]} |"]
+    if pending:
+        (dest / "draft.wiki").write_text(redact(draft.read_text(encoding="utf-8")).rstrip() + "\n", encoding="utf-8")
+        lines.append("| [draft.wiki](draft.wiki) | Подготовленная дополненная версия, **на вики ещё не сохранена** |")
+    if (src / "performances.md").exists():
+        (dest / "performances.md").write_text((src / "performances.md").read_text(encoding="utf-8").rstrip() + "\n",
+                                              encoding="utf-8")
+        lines.append("| [performances.md](performances.md) | Готовые блоки исполнений для страниц песен |")
+    lines += ["| [versions/](versions) | Все версии статьи, по файлу на версию |", "",
+              "## Версии", "", "| Дата | Версия | Знаков | Пояснение | Ссылки |", "|---|---|---|---|---|", *reversed(rows), "",
+              "Даты — по всемирному времени. Версии, где текст не менялся (переименование страницы), пропущены.", "",
+              "Статью писали разные участники вики; авторы каждой правки указаны в "
+              "[истории страницы](https://bard-wiki.net/index.php?title="
+              f"{quote_url('Костромин,_Александр_Николаевич')}&action=history). Права на текст принадлежат им.", ""]
+    (dest / "README.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 # ---------- портрет ----------
 
 def export_persona(out: Path):
@@ -388,7 +467,7 @@ def export_persona(out: Path):
 
 def write_llms_txt(out: Path, index: list[dict]):
     groups = [("Портрет", None), ("Статьи и доклады", "статья"), ("Методика гитарной школы", "методика"),
-              ("Интервью", "интервью"), ("Расшифровки лекций и концертов", "расшифровка"),
+              ("Интервью", "интервью"), ("Расшифровки лекций, концертов и радиопередач", "расшифровка"),
               ("Говорят о нём", "о нём"),
               ("Форум ЦАП", "форум")]
     lines = ["# Архив Александра Николаевича Костромина (1951–2026)", "",
@@ -401,6 +480,8 @@ def write_llms_txt(out: Path, index: list[dict]):
             lines += ["- [Портрет: биография, манера, взгляды](persona/portrait.md)"]
             if (out / "texts" / "repertoire.md").exists():
                 lines.append("- [Песни в его исполнении](texts/repertoire.md)")
+            if (out / "bard-wiki" / "README.md").exists():
+                lines.append("- [Статья на Бард-Вики и её версии](bard-wiki/README.md)")
         else:
             items = [i for i in index if i["type"] == kind]
             items.sort(key=lambda i: (i.get("date") or i.get("uploaded") or "", i["path"]))
@@ -420,6 +501,7 @@ def main():
              + export_forum(out))
     export_persona(out)
     export_repertoire(out)
+    export_wiki(out)
     write_llms_txt(out, index)
     (out / "texts" / "index.jsonl").write_text(
         "".join(json.dumps(i, ensure_ascii=False) + "\n" for i in index), encoding="utf-8")
