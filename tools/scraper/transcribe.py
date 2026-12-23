@@ -259,11 +259,19 @@ def transcribe(vid: str):
     print(f"готово -> {target}")
 
 
+def checked_by_whisper(vid: str) -> int:
+    """Сколько фрагментов сверено не второй моделью по звуку, а с независимой расшифровкой Whisper."""
+    files = (AUDIO / vid / CHUNK_DIR).glob("*.verify.json")
+    return sum(json.loads(f.read_text(encoding="utf-8")).get("by") == "whisper" for f in files)
+
+
 def write_transcript(vid: str, meta: dict, texts: list[str], total: int, unverified: int = 0):
     note = "" if len(texts) == total else f" — ЧАСТИЧНО: готово {len(texts)} из {total} фрагментов"
     if unverified:
         note += (f"; со записью сверено {total - unverified} из {total} фрагментов"
                  if unverified < total else "; сверка с записью ещё не проводилась")
+    if by_whisper := checked_by_whisper(vid):
+        note += f"; {by_whisper} из {total} фрагментов проверено по второй расшифровке (Whisper)"
     header = (f"# {meta.get('title')}\n\n{meta.get('url') or 'https://www.youtube.com/watch?v=' + vid}\n"
               f"Канал: {meta.get('channel')}, загружено {meta.get('upload_date')}\n"
               f"Расшифровка: {MODEL}, сверка с записью: {VERIFY_MODEL} (автоматическая, возможны ошибки){note}\n\n")

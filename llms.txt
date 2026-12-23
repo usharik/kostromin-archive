@@ -103,12 +103,19 @@
 - [Вита Левинсон. 28.11.2014. ЦАП. 1-е отделение](texts/talks/2014-11-28_IqZQ2wWY4uk_vita-levinson-28-11-2014-tsap-1-e-otdelenie.md): 2014-11-28
 - [Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение](texts/talks/2014-11-28_uc48ZSvnYoc_vita-levinson-28-11-2014-tsap-2-e-otdelenie.md): 2014-11-28
 - [Зимородок-2015. Миниконцерт Александра Костромина](texts/talks/2015-02-07_W-9D_mYdRJw_zimorodok-2015-minikontsert-aleksandra-kostromina.md): 2015-02-07
+- [«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин](texts/talks/2015-04-10_echo-2015-04-10_avtorskaya-pesnya-na-ehe-moskvy-10-04-2015-igor-karimov-alek.md): 2015-04-10
+- [«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин](texts/talks/2015-08-23_echo-2015-08-23_avtorskaya-pesnya-na-ehe-moskvy-23-08-2015-igor-karimov-alek.md): 2015-08-23
 - [Вита Левинсон, Александр Костромин. 02.06.2016. Гиперион. 2-е отделение](texts/talks/2016-06-02_eB9PZ0D7KFQ_vita-levinson-aleksandr-kostromin-02-06-2016-giperion-2-e-ot.md): 2016-06-02
 - [Вита Левинсон, Александр Костромин. 02.06.2016. Гиперион. 1-е отделение](texts/talks/2016-06-02_wNktT0VRm8s_vita-levinson-aleksandr-kostromin-02-06-2016-giperion-1-e-ot.md): 2016-06-02
+- [«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин](texts/talks/2016-06-11_echo-2016-06-11_avtorskaya-pesnya-na-ehe-moskvy-11-06-2016-aleksandr-kostrom.md): 2016-06-11
+- [«Авторская песня» на «Эхе Москвы», 26.11.2016: Памяти Евгения Аграновича: Александр Костромин, Андрей Яновский](texts/talks/2016-11-26_echo-2016-11-26_avtorskaya-pesnya-na-ehe-moskvy-26-11-2016-pamyati-evgeniya.md): 2016-11-26
+- [«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин](texts/talks/2017-03-18_echo-2017-03-18_avtorskaya-pesnya-na-ehe-moskvy-18-03-2017-aleksandr-gorodni.md): 2017-03-18
 - [Вита Левинсон 02.11.2017. ЦАП 1 отделение](texts/talks/2017-11-02_57Qwbiz44n4_vita-levinson-02-11-2017-tsap-1-otdelenie.md): 2017-11-02
 - [Вита Левинсон 02.11.2017. ЦАП 2 отделение](texts/talks/2017-11-02_pet8DM-Vcfo_vita-levinson-02-11-2017-tsap-2-otdelenie.md): 2017-11-02
 - [XXX Зимородок-2018. Александр Костромин](texts/talks/2018-02-02_ZUY3pJ8kvi0_xxx-zimorodok-2018-aleksandr-kostromin.md): 2018-02-02
 - [XXX Зимородок-2018. Микрофонная практика](texts/talks/2018-02-03_CWabpPQ45DA_xxx-zimorodok-2018-mikrofonnaya-praktika.md): 2018-02-03
+- [«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин](texts/talks/2018-03-31_echo-2018-03-31_avtorskaya-pesnya-na-ehe-moskvy-31-03-2018-aleksandr-gorodni.md): 2018-03-31
+- [«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский](texts/talks/2018-07-28_echo-2018-07-28_avtorskaya-pesnya-na-ehe-moskvy-28-07-2018-galina-krylova-al.md): 2018-07-28
 - [Вита Левинсон в ЦАП (15.02.2019) - 2 отделение](texts/talks/2019-02-15_-oN_Rc-GvzU_vita-levinson-v-tsap-15-02-2019-2-otdelenie.md): 2019-02-15
 - [Вита Левинсон в ЦАП (15.02.2019) - 1 отделение](texts/talks/2019-02-15_7WRkoH-H2fg_vita-levinson-v-tsap-15-02-2019-1-otdelenie.md): 2019-02-15
 - [Александр Костромин. Что Такое Авторская Песня? Лекция, прочитанная в 1,5 классе ГШ 25 марта 2019 г.](texts/talks/2019-03-25_WTYXCo0qgRg_aleksandr-kostromin-chto-takoe-avtorskaya-pesnya-lektsiya-pr.md): 2019-03-25

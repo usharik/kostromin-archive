@@ -1198,6 +1198,20 @@
     "recording": null
    },
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "47:47",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2015-12-12",
     "event": "«Споём вместе!» №78 «СЛУШАЙ, НА ВРЕМЯ ВРЕМЯ ПОЗАБУДЬ…»",
     "role": "аккомпанировал",
@@ -1335,9 +1349,9 @@
     "recording": null
    }
   ],
-  "sang": 16,
+  "sang": 17,
   "accompanied": 4,
-  "recorded": 8
+  "recorded": 9
  },
  {
   "title": "Сумерки",
@@ -2162,6 +2176,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 25",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2019-05-30",
     "event": "30 мая 2019 -- Александр Костромин.",
     "role": "пел",
@@ -2192,7 +2215,7 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
   "recorded": 2
  },
@@ -2225,6 +2248,20 @@
     }
    },
    {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "1:05:34",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2015-02-21",
     "event": "«Споём вместе!» №73 «С МОИМ СЕРЁГОЙ МЫ ШАГАЕМ ПО ПЕТРОВКЕ»",
     "role": "пел",
@@ -2241,9 +2278,9 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Закон природы",
@@ -2267,6 +2304,32 @@
     "recording": null,
     "track": "21",
     "duration": "03:15"
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 0
+ },
+ {
+  "title": "История о том, как Клим Петрович Коломийцев восстал против экономической помощи слаборазвитым странам",
+  "first_line": "",
+  "music": [
+   "Александр Галич"
+  ],
+  "lyrics": [
+   "Александр Галич"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 22",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
    }
   ],
   "sang": 1,
@@ -2389,6 +2452,46 @@
      "url": "https://www.youtube.com/watch?v=W-9D_mYdRJw&t=2653s",
      "time": "44:13",
      "title": "Зимородок-2015. Миниконцерт Александра Костромина",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 2,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Ночной дозор",
+  "first_line": "Когда в городе гаснут праздники",
+  "music": [
+   "Александр Галич"
+  ],
+  "lyrics": [
+   "Александр Галич"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 21",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "1:30:31",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -2652,6 +2755,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 23",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2017-05-25",
     "event": "Александр Костромин. 25.05.2017 ЦАП. 2-е отделение",
     "role": "пел",
@@ -2677,7 +2789,7 @@
     "duration": "09:21"
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
   "recorded": 1
  },
@@ -3138,6 +3250,22 @@
     }
    },
    {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "53:52",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-01-12",
     "event": "«Споём вместе!» №102 «ПОДТЯНУВШИ СТРУНЫ СТАРЕНЬКОЙ ГИТАРЫ…»",
     "role": "пел",
@@ -3158,9 +3286,9 @@
     }
    }
   ],
-  "sang": 10,
+  "sang": 11,
   "accompanied": 1,
-  "recorded": 3
+  "recorded": 4
  },
  {
   "title": "Ах, не ревнуй",
@@ -4295,6 +4423,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 20",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2006-03-10",
     "event": "«Споём вместе!» №4 «ПОД УПРАВЛЕНИЕМ ЛЮБВИ»",
     "role": "пел",
@@ -4343,7 +4480,7 @@
     "recording": null
    }
   ],
-  "sang": 3,
+  "sang": 4,
   "accompanied": 1,
   "recorded": 0
  },
@@ -4566,6 +4703,22 @@
     "recording": null
    },
    {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "16:33",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-01-12",
     "event": "«Споём вместе!» №102 «ПОДТЯНУВШИ СТРУНЫ СТАРЕНЬКОЙ ГИТАРЫ…»",
     "role": "пел",
@@ -4595,9 +4748,9 @@
     "recording": null
    }
   ],
-  "sang": 8,
+  "sang": 9,
   "accompanied": 2,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Жена французского посла",
@@ -4951,6 +5104,20 @@
     "recording": null
    },
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "1:08:38",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2015-02-07",
     "event": "Зимородок-2015. Миниконцерт Александра Костромина",
     "role": "пел",
@@ -4963,11 +5130,25 @@
      "title": "Зимородок-2015. Миниконцерт Александра Костромина",
      "approx": false
     }
+   },
+   {
+    "date": "2015-08-23",
+    "event": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+     "time": "21:28",
+     "title": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 2,
+  "sang": 4,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 3
  },
  {
   "title": "Канарские острова",
@@ -5021,11 +5202,27 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_883.html",
     "recording": null
+   },
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "4:57",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
    }
   ],
   "sang": 1,
-  "accompanied": 0,
-  "recorded": 0
+  "accompanied": 1,
+  "recorded": 1
  },
  {
   "title": "Кончаковна",
@@ -5156,6 +5353,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 8",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2006-03-10",
     "event": "«Споём вместе!» №4 «ПОД УПРАВЛЕНИЕМ ЛЮБВИ»",
     "role": "пел",
@@ -5245,7 +5451,7 @@
     }
    }
   ],
-  "sang": 6,
+  "sang": 7,
   "accompanied": 1,
   "recorded": 2
  },
@@ -5553,11 +5759,27 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_943.html",
     "recording": null
+   },
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "9:42",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 8,
+  "sang": 9,
   "accompanied": 3,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Навстречу судьбе",
@@ -6208,6 +6430,60 @@
   "recorded": 1
  },
  {
+  "title": "Острова в океане",
+  "first_line": "",
+  "music": [
+   "Александр Городницкий"
+  ],
+  "lyrics": [
+   "Александр Городницкий"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": null,
+    "event": "Александр Костромин – «Юбилей (70) в кругу друзей»",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3623s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3623s",
+     "time": "1:00:23",
+     "title": "Александр Костромин – «Юбилей (70) в кругу друзей»",
+     "approx": false
+    }
+   },
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 7",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
+    "date": "2023-06-22",
+    "event": "Концерт Александра Костромина 22 июня 2023 г",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=CoXXPiDk-yo&t=4492s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=CoXXPiDk-yo&t=4492s",
+     "time": "1:14:52",
+     "title": "Концерт Александра Костромина 22 июня 2023 г",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 3,
+  "accompanied": 0,
+  "recorded": 2
+ },
+ {
   "title": "Памятник",
   "first_line": "Я обошёл все континенты света",
   "music": [],
@@ -6449,6 +6725,38 @@
     "recording": null
    },
    {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "13:28",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "40:13",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-09-13",
     "event": "Александр Костромин -- 13 сентября 2018",
     "role": "пел",
@@ -6477,9 +6785,9 @@
     }
    }
   ],
-  "sang": 3,
-  "accompanied": 0,
-  "recorded": 1
+  "sang": 4,
+  "accompanied": 1,
+  "recorded": 3
  },
  {
   "title": "Перекаты",
@@ -6776,6 +7084,22 @@
   "note": "",
   "performances": [
    {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "32:40",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-09-13",
     "event": "Александр Костромин -- 13 сентября 2018",
     "role": "пел",
@@ -6788,8 +7112,8 @@
    }
   ],
   "sang": 1,
-  "accompanied": 0,
-  "recorded": 0
+  "accompanied": 1,
+  "recorded": 1
  },
  {
   "title": "Песня о жёнах",
@@ -7333,6 +7657,23 @@
     }
    },
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов",
+     "Нателла Болтянская"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "3:18",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-01-16",
     "event": "«Споём вместе!» №79 «А НА ЧИСТЫХ ПРУДАХ ЛЁД КОНЬКАМИ ЗВЕНИТ…»",
     "role": "аккомпанировал",
@@ -7364,9 +7705,9 @@
     "recording": null
    }
   ],
-  "sang": 3,
+  "sang": 4,
   "accompanied": 1,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Поэты песенок не любят",
@@ -7409,6 +7750,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 1",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2010-01-09",
     "event": "«Споём вместе!» №35 «СНЕГ ЗА ОКОШКОМ КРУЖИТСЯ»",
     "role": "пел",
@@ -7444,7 +7794,7 @@
     "recording": null
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 2,
   "recorded": 0
  },
@@ -8609,6 +8959,22 @@
     "recording": null
    },
    {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "9:35",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-01-12",
     "event": "«Споём вместе!» №102 «ПОДТЯНУВШИ СТРУНЫ СТАРЕНЬКОЙ ГИТАРЫ…»",
     "role": "пел",
@@ -8627,8 +8993,8 @@
    }
   ],
   "sang": 12,
-  "accompanied": 2,
-  "recorded": 3
+  "accompanied": 3,
+  "recorded": 4
  },
  {
   "title": "Что пели мы в студенчестве своём",
@@ -8837,11 +9203,27 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_943.html",
     "recording": null
+   },
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "48:28",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
    }
   ],
   "sang": 1,
-  "accompanied": 0,
-  "recorded": 0
+  "accompanied": 1,
+  "recorded": 1
  },
  {
   "title": "Я из дома выхожу, на страну свою гляжу",
@@ -9255,6 +9637,22 @@
     "recording": null
    },
    {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Нателла Болтянская"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "22:00",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-12-10",
     "event": "«Споём вместе!» №85 «ТЕБЕ ЕЩЁ НЕ ПОЗДНО НА ПАЛУБУ ВЗОЙТИ»",
     "role": "пел",
@@ -9296,9 +9694,9 @@
     "recording": null
    }
   ],
-  "sang": 5,
+  "sang": 6,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Ой-ё-ёй!",
@@ -9905,6 +10303,32 @@
   "recorded": 1
  },
  {
+  "title": "33-й трамвай",
+  "first_line": "",
+  "music": [
+   "Пётр Старчик"
+  ],
+  "lyrics": [
+   "Александр Радковский"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 18",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 0
+ },
+ {
   "title": "Воробьиная ночь",
   "first_line": "Григорий Савич идет по шляху",
   "music": [
@@ -9937,6 +10361,32 @@
   "sang": 1,
   "accompanied": 0,
   "recorded": 1
+ },
+ {
+  "title": "Григорий Саввич",
+  "first_line": "",
+  "music": [
+   "Пётр Старчик"
+  ],
+  "lyrics": [
+   "Александр Радковский"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 19",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 0
  },
  {
   "title": "Трамвай",
@@ -10589,6 +11039,20 @@
     "recording": null
    },
    {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "1:12:00",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2024-06-27",
     "event": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
     "role": "пел",
@@ -10598,6 +11062,46 @@
     "recording": {
      "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2847s",
      "time": "47:27",
+     "title": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 3,
+  "accompanied": 0,
+  "recorded": 2
+ },
+ {
+  "title": "Мы пойдём за белыми грибами в лес",
+  "first_line": "",
+  "music": [
+   "Алла Зимина"
+  ],
+  "lyrics": [
+   "Алла Зимина"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 16",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
+    "date": "2024-06-27",
+    "event": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2842s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2842s",
+     "time": "47:22",
      "title": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
      "approx": false
     }
@@ -10701,6 +11205,20 @@
   "note": "с использованием стихов Сергея Кречетова",
   "performances": [
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:16:06",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2020-01-16",
     "event": "Безымянная песня. А.Костромин, М.Кривошеев. 16.01.2020",
     "role": "пел",
@@ -10717,9 +11235,9 @@
     "duration": "05:11"
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Подари мне рассвет",
@@ -10945,6 +11463,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2015-08-23",
+    "event": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+     "time": "33:43",
+     "title": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-10-06",
     "event": "«Споём вместе!» №99 «НО ПЕСНЯ ЕЩЁ НЕ ДОПЕТА…»",
     "role": "пел",
@@ -10975,9 +11507,9 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Школа, тренировка, дискотека",
@@ -11168,7 +11700,6 @@
     "event": "Концерт Натальи Быстровой и Александра Костромина 26 мая 2022г",
     "role": "пел",
     "with": [
-     "КОСТРОМИН",
      "БЫСТРОВА"
     ],
     "source": "запись выступления",
@@ -11785,6 +12316,22 @@
   "note": "",
   "performances": [
    {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2660s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2660s",
+     "time": "44:20",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-02-09",
     "event": "«Споём вместе!» №103 «ВЕЧЕР БРОДИТ ПО ЛЕСНЫМ ДОРОЖКАМ…»",
     "role": "аккомпанировал",
@@ -11801,9 +12348,9 @@
     }
    }
   ],
-  "sang": 0,
+  "sang": 1,
   "accompanied": 1,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Осенняя песня о зиме",
@@ -11902,6 +12449,15 @@
   "authors_source": "источник",
   "note": "",
   "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 5",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
    {
     "date": "2003-01-31",
     "event": "фестиваль «Зимородок-2003», Саров — Концерт мэтров и мастеров",
@@ -12009,7 +12565,7 @@
     }
    }
   ],
-  "sang": 8,
+  "sang": 9,
   "accompanied": 0,
   "recorded": 6
  },
@@ -12189,6 +12745,22 @@
     "recording": null
    },
    {
+    "date": "2014-11-28",
+    "event": "Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=uc48ZSvnYoc&t=3016s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=uc48ZSvnYoc&t=3016s",
+     "time": "50:16",
+     "title": "Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение",
+     "approx": false
+    }
+   },
+   {
     "date": "2017-03-12",
     "event": "«Споём вместе!» №88 «СРЕДИ МИРОВ В МЕРЦАНИИ СВЕТИЛ…»",
     "role": "пел",
@@ -12292,9 +12864,9 @@
     }
    }
   ],
-  "sang": 15,
+  "sang": 16,
   "accompanied": 1,
-  "recorded": 4
+  "recorded": 5
  },
  {
   "title": "Золотые листы под ногами шуршат",
@@ -12565,6 +13137,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:35:23",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-05-31",
     "event": "Александр Костромин -- 31 мая 2018",
     "role": "пел",
@@ -12576,9 +13162,9 @@
     "duration": "06:59"
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Никого не будет в доме",
@@ -13145,6 +13731,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "1:38:01",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-05-09",
     "event": "«Споём вместе!» №106 «ПОКА ЗЕМЛЯ ЕЩЁ ВЕРТИТСЯ…»",
     "role": "пел",
@@ -13169,9 +13769,9 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Батальное полотно",
@@ -14544,6 +15144,20 @@
     "recording": null
    },
    {
+    "date": "2015-08-23",
+    "event": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+     "time": "7:15",
+     "title": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-02-10",
     "event": "«Споём вместе!» №95 «В ЛЮБУЮ СТОРОНУ ТВОЕЙ ДУШИ!»",
     "role": "пел",
@@ -14593,9 +15207,9 @@
     }
    }
   ],
-  "sang": 6,
+  "sang": 7,
   "accompanied": 1,
-  "recorded": 3
+  "recorded": 4
  },
  {
   "title": "Дорожная песня",
@@ -15500,6 +16114,22 @@
     "recording": null
    },
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "1:19:27",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2014-05-10",
     "event": "«Споём вместе!» №68 «ЧТОБ НЕ ПРОПАСТЬ ПООДИНОЧКЕ…»",
     "role": "пел",
@@ -15583,9 +16213,9 @@
     "recording": null
    }
   ],
-  "sang": 11,
+  "sang": 12,
   "accompanied": 1,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Настоящих людей так немного",
@@ -15796,11 +16426,27 @@
      "title": "Споём вместе 103. Юбилеи песен 1959 и 1969 годов. 09.02.2019. Лекторий 1С. 2 отделение.",
      "approx": true
     }
+   },
+   {
+    "date": "2019-02-15",
+    "event": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=789s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=789s",
+     "time": "13:09",
+     "title": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+     "approx": false
+    }
    }
   ],
-  "sang": 0,
+  "sang": 1,
   "accompanied": 2,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Первое послевоенное танго",
@@ -15982,6 +16628,22 @@
   "note": "",
   "performances": [
    {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "1:41:15",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2021-05-08",
     "event": "«Споём вместе!» №120 «А МЫ С НАДЕЖДОЙ В БУДУЩЕЕ — СВЕТ!»",
     "role": "пел",
@@ -16012,9 +16674,9 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Песенка Мальвины",
@@ -16062,6 +16724,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "13:03",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-02-09",
     "event": "«Споём вместе!» №103 «ВЕЧЕР БРОДИТ ПО ЛЕСНЫМ ДОРОЖКАМ…»",
     "role": "аккомпанировал",
@@ -16079,9 +16755,9 @@
     }
    }
   ],
-  "sang": 0,
+  "sang": 1,
   "accompanied": 1,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Песенка о ваньке морозове",
@@ -16353,6 +17029,20 @@
     "recording": null
    },
    {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "3:36",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2017-02-11",
     "event": "«Споём вместе!» №87 «Я В СИНИЙ ТРОЛЛЕЙБУС САЖУСЬ НА ХОДУ…»",
     "role": "аккомпанировал",
@@ -16403,9 +17093,9 @@
     }
    }
   ],
-  "sang": 5,
+  "sang": 6,
   "accompanied": 1,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Песенка о молодом гусаре",
@@ -19160,6 +19850,20 @@
     }
    },
    {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "1:00:57",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2014-01-11",
     "event": "«Споём вместе!» №64 «ЗА ТЕХ, КТО НА ЗЕМЛЕ»",
     "role": "пел",
@@ -19262,9 +19966,9 @@
     "recording": null
    }
   ],
-  "sang": 17,
+  "sang": 18,
   "accompanied": 0,
-  "recorded": 3
+  "recorded": 4
  },
  {
   "title": "Солнышко сияет",
@@ -20328,6 +21032,38 @@
     }
    },
    {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1331s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1331s",
+     "time": "22:11",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
+   },
+   {
+    "date": "2019-02-15",
+    "event": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=1447s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=1447s",
+     "time": "24:07",
+     "title": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+     "approx": false
+    }
+   },
+   {
     "date": "2022-12-17",
     "event": "«Споём вместе!» №130 «А ВО ДВОРЕ ИДЁТ СНЕЖОК…»",
     "role": "пел",
@@ -20339,9 +21075,9 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 4,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 3
  },
  {
   "title": "Ланка",
@@ -20897,6 +21633,22 @@
     "recording": null
    },
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "1:44:53",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-02-10",
     "event": "«Споём вместе!» №95 «В ЛЮБУЮ СТОРОНУ ТВОЕЙ ДУШИ!»",
     "role": "пел",
@@ -20916,9 +21668,9 @@
     }
    }
   ],
-  "sang": 3,
+  "sang": 4,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Грустно думать, что завянут осенью цветы",
@@ -21959,6 +22711,20 @@
   "note": "в переводе Давида Самойлова",
   "performances": [
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "54:28",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2024-01-13",
     "event": "«Споём вместе!» №140 «СТАРЫЙ НОВЫЙ ГОД»",
     "role": "пел",
@@ -21971,9 +22737,9 @@
     "recording": null
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Переведи меня через майдан последняя просьба старого лирника",
@@ -22017,6 +22783,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "22:24",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2023-01-14",
     "event": "«Споём вместе!» №131 «СТАРЫЙ НОВЫЙ ГОД»",
     "role": "пел",
@@ -22034,9 +22814,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "ШАЛАНДЫ. Из к/ф «Два бойца...»",
@@ -23102,6 +23882,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "1:29:55",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-11-09",
     "event": "«Споём вместе!» №108 «Приходят к нам из сказок чудеса»",
     "role": "пел",
@@ -23119,9 +23913,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Про дикого вепря",
@@ -23944,7 +24738,6 @@
     "event": "Александр Костромин, концерт в Московском Городском Центре Авторской Песни (КСП). Закрытие сезона.",
     "role": "пел",
     "with": [
-     "КОСТРОМИН",
      "ДРУГОЙ"
     ],
     "source": "запись выступления",
@@ -25768,11 +26561,27 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_504.html",
     "recording": null
+   },
+   {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2906s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2906s",
+     "time": "48:26",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
    }
   ],
-  "sang": 0,
+  "sang": 1,
   "accompanied": 1,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Названья зим",
@@ -25827,6 +26636,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:12:51",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-10-06",
     "event": "«Споём вместе!» №99 «НО ПЕСНЯ ЕЩЁ НЕ ДОПЕТА…»",
     "role": "пел",
@@ -25843,9 +26666,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Шуберт франц",
@@ -28043,6 +28866,22 @@
   "note": "",
   "performances": [
    {
+    "date": "2016-11-26",
+    "event": "«Авторская песня» на «Эхе Москвы», 26.11.2016: Памяти Евгения Аграновича: Александр Костромин, Андрей Яновский",
+    "role": "пел",
+    "with": [
+     "Андрей Яновский"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-11-26-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-11-26-autorsong-2305.mp3",
+     "time": "35:29",
+     "title": "«Авторская песня» на «Эхе Москвы», 26.11.2016: Памяти Евгения Аграновича: Александр Костромин, Андрей Яновский",
+     "approx": false
+    }
+   },
+   {
     "date": "2019-05-30",
     "event": "30 мая 2019 -- Александр Костромин.",
     "role": "пел",
@@ -28060,9 +28899,9 @@
     "duration": "02:59"
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "От героев былых времён…",
@@ -29070,6 +29909,32 @@
   "recorded": 1
  },
  {
+  "title": "Мелодия в ритме лодки",
+  "first_line": "",
+  "music": [
+   "Евгений Клячкин"
+  ],
+  "lyrics": [
+   "Евгений Клячкин"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 6",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 0
+ },
+ {
   "title": "Моим ровесникам",
   "first_line": "Идёт бычок, качается",
   "music": [
@@ -29492,6 +30357,20 @@
     "recording": null
    },
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "44:35",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-03-23",
     "event": "«Споём вместе!» №81 «АХ, НЕ ДЕЛИ ТЫ С МУЗЫКОЙ СЛОВА…»",
     "role": "пел",
@@ -29509,9 +30388,9 @@
     }
    }
   ],
-  "sang": 4,
+  "sang": 5,
   "accompanied": 1,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Не гляди назад, не гляди",
@@ -30493,11 +31372,27 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_827.html",
     "recording": null
+   },
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "39:43",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 4,
+  "sang": 5,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Люди идут по свету",
@@ -30617,6 +31512,20 @@
     "recording": null
    },
    {
+    "date": "2015-08-23",
+    "event": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+     "time": "13:15",
+     "title": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-12-10",
     "event": "«Споём вместе!» №85 «ТЕБЕ ЕЩЁ НЕ ПОЗДНО НА ПАЛУБУ ВЗОЙТИ»",
     "role": "пел",
@@ -30658,9 +31567,9 @@
     "recording": null
    }
   ],
-  "sang": 6,
+  "sang": 7,
   "accompanied": 1,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Да разве могут дети юга",
@@ -30902,9 +31811,18 @@
   "lyrics": [
    "Иосиф Бродский"
   ],
-  "authors_source": "модель",
+  "authors_source": "источник",
   "note": "",
   "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 17",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
    {
     "date": "2024-06-07",
     "event": "Александр Костромин и Наталья Быстрова. «Гиперион», 07.06.24",
@@ -30922,7 +31840,7 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
   "recorded": 1
  },
@@ -31783,11 +32701,27 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_573.html",
     "recording": null
+   },
+   {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "12:14",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "У хороших людей",
@@ -32207,7 +33141,6 @@
     "event": "РЕКА-2019. Мини-концерт Костромина и Матюшина.",
     "role": "пел",
     "with": [
-     "КОСТРОМИН",
      "МАТЮШИН"
     ],
     "source": "запись выступления",
@@ -32962,65 +33895,6 @@
   "recorded": 1
  },
  {
-  "title": "Органист",
-  "first_line": "Рост у меня не больше валенка...",
-  "music": [
-   "М. Анчаров"
-  ],
-  "lyrics": [
-   "М. Анчаров"
-  ],
-  "authors_source": "модель",
-  "note": "",
-  "performances": [
-   {
-    "date": "2003-01-31",
-    "event": "фестиваль «Зимородок-2003», Саров — Концерт классической АП",
-    "role": "пел",
-    "with": [],
-    "source": "аудио (КСП «Поиск»)",
-    "url": "https://www.ksppoisk.ru/images/audio/classic2003/track03.mp3",
-    "recording": {
-     "url": "https://www.ksppoisk.ru/images/audio/classic2003/track03.mp3",
-     "time": null,
-     "title": "«Зимородок-2003» — Концерт классической АП (аудио)",
-     "approx": false
-    }
-   },
-   {
-    "date": "2021-05-27",
-    "event": "Концерт Александра Костромина 27 мая 2021 г",
-    "role": "пел",
-    "with": [],
-    "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=vUSPbfzhxdo&t=230s",
-    "recording": {
-     "url": "https://www.youtube.com/watch?v=vUSPbfzhxdo&t=230s",
-     "time": "3:50",
-     "title": "Концерт Александра Костромина 27 мая 2021 г",
-     "approx": false
-    }
-   },
-   {
-    "date": "2025-06-26",
-    "event": "Александр Костромин, концерт в Московском Городском Центре Авторской Песни (КСП). Закрытие сезона.",
-    "role": "пел",
-    "with": [],
-    "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=sxllI7SYkk0&t=7335s",
-    "recording": {
-     "url": "https://www.youtube.com/watch?v=sxllI7SYkk0&t=7335s",
-     "time": "2:02:15",
-     "title": "Александр Костромин, концерт в Московском Городском Центре Авторской Песни (КСП). Закрытие сезона.",
-     "approx": false
-    }
-   }
-  ],
-  "sang": 3,
-  "accompanied": 0,
-  "recorded": 3
- },
- {
   "title": "Обязательно будет пятница",
   "first_line": "Злыми буднями время катится",
   "music": [
@@ -33210,6 +34084,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "35:53",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-02-13",
     "event": "«Споём вместе!» №80 «ТАК ОСТАВЬТЕ НЕНУЖНЫЕ СПОРЫ…»",
     "role": "пел",
@@ -33223,6 +34111,20 @@
      "url": "https://www.youtube.com/watch?v=SncxH0YvTDA&t=261s",
      "time": "4:21",
      "title": "Споём вместе 80. 13.02.2016. Лекторий 1С. 1-е отделение.",
+     "approx": false
+    }
+   },
+   {
+    "date": "2018-07-28",
+    "event": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+     "time": "16:40",
+     "title": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
      "approx": false
     }
    },
@@ -33241,9 +34143,9 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 4,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 4
  },
  {
   "title": "Баллада о парашютах",
@@ -33357,6 +34259,15 @@
     }
    },
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 9",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2011-01-08",
     "event": "«Споём вместе!» №43 «КОГДА ЗИМНИЙ ВЕЧЕР УСНЁТ ТИХИМ СНОМ»",
     "role": "пел",
@@ -33366,7 +34277,7 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
   "recorded": 1
  },
@@ -33425,6 +34336,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 15",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2022-09-15",
     "event": "Концерт Александра Костромина 15 сентября 2022г",
     "role": "пел",
@@ -33448,7 +34368,7 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
   "recorded": 1
  },
@@ -33479,6 +34399,46 @@
   "sang": 1,
   "accompanied": 0,
   "recorded": 0
+ },
+ {
+  "title": "Звук шагов",
+  "first_line": "Звук шагов, шагов",
+  "music": [
+   "Михаил Анчаров"
+  ],
+  "lyrics": [
+   "Михаил Анчаров"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 12",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
+    "date": "2018-07-28",
+    "event": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+     "time": "42:54",
+     "title": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 2,
+  "accompanied": 0,
+  "recorded": 1
  },
  {
   "title": "Кап-кап",
@@ -33534,6 +34494,88 @@
   "sang": 3,
   "accompanied": 0,
   "recorded": 1
+ },
+ {
+  "title": "Органист",
+  "first_line": "Рост у меня не больше валенка...",
+  "music": [
+   "Михаил Анчаров"
+  ],
+  "lyrics": [
+   "Михаил Анчаров"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 10",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
+    "date": "2003-01-31",
+    "event": "фестиваль «Зимородок-2003», Саров — Концерт классической АП",
+    "role": "пел",
+    "with": [],
+    "source": "аудио (КСП «Поиск»)",
+    "url": "https://www.ksppoisk.ru/images/audio/classic2003/track03.mp3",
+    "recording": {
+     "url": "https://www.ksppoisk.ru/images/audio/classic2003/track03.mp3",
+     "time": null,
+     "title": "«Зимородок-2003» — Концерт классической АП (аудио)",
+     "approx": false
+    }
+   },
+   {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "28:10",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
+    "date": "2021-05-27",
+    "event": "Концерт Александра Костромина 27 мая 2021 г",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=vUSPbfzhxdo&t=230s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=vUSPbfzhxdo&t=230s",
+     "time": "3:50",
+     "title": "Концерт Александра Костромина 27 мая 2021 г",
+     "approx": false
+    }
+   },
+   {
+    "date": "2025-06-26",
+    "event": "Александр Костромин, концерт в Московском Городском Центре Авторской Песни (КСП). Закрытие сезона.",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=sxllI7SYkk0&t=7335s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=sxllI7SYkk0&t=7335s",
+     "time": "2:02:15",
+     "title": "Александр Костромин, концерт в Московском Городском Центре Авторской Песни (КСП). Закрытие сезона.",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 5,
+  "accompanied": 0,
+  "recorded": 4
  },
  {
   "title": "Песня о психе из больницы имени ганнушкина, который не отдавал санитарам свою пограничную фуражку",
@@ -34033,11 +35075,25 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_467.html",
     "recording": null
+   },
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "46:13",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Песня слепцов",
@@ -34109,11 +35165,25 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_827.html",
     "recording": null
+   },
+   {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "12:35",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Трубач",
@@ -34158,6 +35228,20 @@
     "recording": null
    },
    {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "10:31",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2021-12-18",
     "event": "«Споём вместе!» №122 «…БЫЛ НАСТОЯЩИМ ТРУБАЧОМ»",
     "role": "пел",
@@ -34190,9 +35274,9 @@
     "recording": null
    }
   ],
-  "sang": 4,
+  "sang": 5,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Хромой король",
@@ -34363,9 +35447,7 @@
     "date": "2024-02-15",
     "event": "Александр Костромин и Максим Кривошеев \"Безымянная авторская песня\", 15.02.2024, часть 2 (из 2)",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=378V-xw10_U&t=1595s",
     "recording": {
@@ -34415,6 +35497,36 @@
      "url": "https://www.youtube.com/watch?v=bxElP0LTuWc&t=4152s",
      "time": "1:09:12",
      "title": "Споём вместе №7 «НЕ ВЕРЬ РАЗЛУКАМ, СТАРИНА, ИЛИ ПРОСТО ВИЗБОР». 26..05.2006 Политехнический",
+     "approx": false
+    }
+   },
+   {
+    "date": "2009-12-20",
+    "event": "\"Солнечный зайчик-2009\" в передаче \"Нефальшивою струною\". Гость - Александр Костромин. Запорожье.",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=uTJa6pA8s94&t=1815s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=uTJa6pA8s94&t=1815s",
+     "time": "30:15",
+     "title": "\"Солнечный зайчик-2009\" в передаче \"Нефальшивою струною\". Гость - Александр Костромин. Запорожье.",
+     "approx": false
+    }
+   },
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "19:45",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    },
@@ -34479,9 +35591,9 @@
     }
    }
   ],
-  "sang": 5,
+  "sang": 7,
   "accompanied": 0,
-  "recorded": 4
+  "recorded": 6
  },
  {
   "title": "Спляшем, пегги, спляшем",
@@ -34850,6 +35962,20 @@
     }
    },
    {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "1:03:30",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-04-07",
     "event": "«Споём вместе!» №97 «ВЕДЬ ВЕСНА В КАРЕТЕ ЭТОЙ!»",
     "role": "пел",
@@ -34864,9 +35990,9 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Можжевеловый куст",
@@ -35429,6 +36555,22 @@
     "recording": null
    },
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "1:22:40",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-10-15",
     "event": "«Споём вместе!» №83 «КАКОЙ БОЛЬШОЙ ВЕТЕР...»",
     "role": "пел",
@@ -35458,9 +36600,9 @@
     "recording": null
    }
   ],
-  "sang": 4,
+  "sang": 5,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Братья капитаны",
@@ -35501,6 +36643,15 @@
      "title": "Поминки по Александру Костромину (часть 2)",
      "approx": false
     }
+   },
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 2",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
    },
    {
     "date": "2005-12-03",
@@ -35603,7 +36754,7 @@
     "recording": null
    }
   ],
-  "sang": 9,
+  "sang": 10,
   "accompanied": 0,
   "recorded": 5
  },
@@ -35700,6 +36851,60 @@
   "sang": 1,
   "accompanied": 0,
   "recorded": 1
+ },
+ {
+  "title": "Дельфиния",
+  "first_line": "",
+  "music": [
+   "Новелла Матвеева"
+  ],
+  "lyrics": [
+   "Новелла Матвеева"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": null,
+    "event": "Александр Костромин, открытие сезона в Городском центре авторской песни (КСП).",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=GMebvaF1hJM&t=3043s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=GMebvaF1hJM&t=3043s",
+     "time": "50:43",
+     "title": "Александр Костромин, открытие сезона в Городском центре авторской песни (КСП).",
+     "approx": false
+    }
+   },
+   {
+    "date": null,
+    "event": "Александр Костромин – «Юбилей (70) в кругу друзей»",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3212s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3212s",
+     "time": "53:32",
+     "title": "Александр Костромин – «Юбилей (70) в кругу друзей»",
+     "approx": false
+    }
+   },
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 4",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   }
+  ],
+  "sang": 3,
+  "accompanied": 0,
+  "recorded": 2
  },
  {
   "title": "Ехал солдат лесом",
@@ -35855,6 +37060,22 @@
   "note": "",
   "performances": [
    {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Нателла Болтянская"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "40:52",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-10-15",
     "event": "«Споём вместе!» №83 «КАКОЙ БОЛЬШОЙ ВЕТЕР...»",
     "role": "пел",
@@ -35884,9 +37105,9 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Луна",
@@ -35947,6 +37168,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 11",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2024-06-07",
     "event": "Александр Костромин и Наталья Быстрова. «Гиперион», 07.06.24",
     "role": "пел",
@@ -35975,7 +37205,7 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
   "recorded": 1
  },
@@ -36113,6 +37343,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 3",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2006-10-07",
     "event": "«Споём вместе!» №8 «А ВСЕ-ТАКИ ЖАЛЬ, ЧТО КОНЧИЛОСЬ ЛЕТО»",
     "role": "пел",
@@ -36152,7 +37391,7 @@
     "recording": null
    }
   ],
-  "sang": 3,
+  "sang": 4,
   "accompanied": 0,
   "recorded": 1
  },
@@ -36269,6 +37508,20 @@
     "recording": null
    },
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:00:10",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2024-10-05",
     "event": "«Споём вместе!» №145 «А ГДЕ-ТО ЕСТЬ ЗЕМЛЯ ДЕЛЬФИНИЯ…»",
     "role": "пел",
@@ -36278,9 +37531,9 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Шарманщик",
@@ -36910,6 +38163,22 @@
     "recording": null
    },
    {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "6:22",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2015-12-12",
     "event": "«Споём вместе!» №78 «СЛУШАЙ, НА ВРЕМЯ ВРЕМЯ ПОЗАБУДЬ…»",
     "role": "пел",
@@ -37003,9 +38272,9 @@
     "recording": null
    }
   ],
-  "sang": 11,
+  "sang": 12,
   "accompanied": 1,
-  "recorded": 4
+  "recorded": 5
  },
  {
   "title": "Бригантина",
@@ -37711,6 +38980,22 @@
     "recording": null
    },
    {
+    "date": "2016-11-26",
+    "event": "«Авторская песня» на «Эхе Москвы», 26.11.2016: Памяти Евгения Аграновича: Александр Костромин, Андрей Яновский",
+    "role": "пел",
+    "with": [
+     "Нателла Болтянская"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-11-26-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-11-26-autorsong-2305.mp3",
+     "time": "22:50",
+     "title": "«Авторская песня» на «Эхе Москвы», 26.11.2016: Памяти Евгения Аграновича: Александр Костромин, Андрей Яновский",
+     "approx": false
+    }
+   },
+   {
     "date": "2018-09-13",
     "event": "Александр Костромин -- 13 сентября 2018",
     "role": "пел",
@@ -37736,9 +39021,9 @@
     }
    }
   ],
-  "sang": 3,
+  "sang": 4,
   "accompanied": 2,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Парус",
@@ -40569,11 +41854,25 @@
      "approx": true,
      "by": "автосубтитры"
     }
+   },
+   {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "58:25",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 0,
+  "sang": 1,
   "accompanied": 1,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Наташка",
@@ -40653,11 +41952,39 @@
      "approx": true,
      "by": "автосубтитры"
     }
+   },
+   {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "59:26",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:39:30",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 1,
+  "sang": 3,
   "accompanied": 1,
-  "recorded": 2
+  "recorded": 4
  },
  {
   "title": "Счастья нет-нет-нет, и монет нет-нет-нет",
@@ -40902,9 +42229,7 @@
     "date": "2022-05-26",
     "event": "Концерт Натальи Быстровой и Александра Костромина 26 мая 2022г",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=T7j4F-xneqQ&t=6738s",
     "recording": {
@@ -41242,6 +42567,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "1:08:19",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2016-02-13",
     "event": "«Споём вместе!» №80 «ТАК ОСТАВЬТЕ НЕНУЖНЫЕ СПОРЫ…»",
     "role": "пел",
@@ -41259,9 +42598,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Сердце с домом, сердце с долгом разлучается",
@@ -41275,6 +42614,20 @@
   "authors_source": "источник",
   "note": "1968",
   "performances": [
+   {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:06:16",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
    {
     "date": "2018-02-10",
     "event": "«Споём вместе!» №95 «В ЛЮБУЮ СТОРОНУ ТВОЕЙ ДУШИ!»",
@@ -41293,9 +42646,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Эх, не додавили, не добили…",
@@ -41645,11 +42998,27 @@
      "title": "Споём вместе 83. 15.10.2016. Посвящение Новелле Матвеевой. Лекторий 1С.. 2-е отделение",
      "approx": false
     }
+   },
+   {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1477s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1477s",
+     "time": "24:37",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Волшебная сила искусства",
@@ -42741,6 +44110,20 @@
     "recording": null
    },
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "39:58",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2017-01-14",
     "event": "«Споём вместе!» №86 «СТАРЫЙ НОВЫЙ ГОД»",
     "role": "пел",
@@ -42754,9 +44137,9 @@
     "recording": null
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 1,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Пароход",
@@ -43734,6 +45117,15 @@
   "note": "",
   "performances": [
    {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 14",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
     "date": "2010-10-14",
     "event": "Александр Костромин - концерт в ЦАП (14.10.2010)",
     "role": "пел",
@@ -43759,7 +45151,7 @@
     "duration": "03:11"
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
   "recorded": 1
  },
@@ -43816,6 +45208,20 @@
     "recording": null
    },
    {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "1:15:38",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2024-02-10",
     "event": "«Споём вместе!» №141 «ПРОСТО ПЕСЕНКУ ПОЮ!..»",
     "role": "пел",
@@ -43830,9 +45236,9 @@
     "recording": null
    }
   ],
-  "sang": 4,
+  "sang": 5,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Песня старого фотографа, который бродит по москве и фотографирует старые кварталы",
@@ -43920,9 +45326,7 @@
     "date": "2022-05-26",
     "event": "Концерт Натальи Быстровой и Александра Костромина 26 мая 2022г",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=T7j4F-xneqQ&t=7554s",
     "recording": {
@@ -43963,6 +45367,15 @@
   "authors_source": "источник",
   "note": "",
   "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 24",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
    {
     "date": "2010-10-14",
     "event": "Александр Костромин - концерт в ЦАП (14.10.2010)",
@@ -44017,9 +45430,49 @@
     }
    }
   ],
-  "sang": 4,
+  "sang": 5,
   "accompanied": 0,
   "recorded": 3
+ },
+ {
+  "title": "Только я пришёл из бани",
+  "first_line": "",
+  "music": [
+   "Юрий Аделунг"
+  ],
+  "lyrics": [
+   "Юрий Аделунг"
+  ],
+  "authors_source": "источник",
+  "note": "",
+  "performances": [
+   {
+    "date": "2003",
+    "event": "сольный альбом «Синяя лодка» (студия «Остров»), дорожка 13",
+    "role": "пел",
+    "with": [],
+    "source": "альбом «Синяя лодка» (bards.ru)",
+    "url": "https://web.archive.org/web/2022/http://www.bards.ru/archives/albom_show.php?id=1302",
+    "recording": null
+   },
+   {
+    "date": "2024-06-27",
+    "event": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+    "role": "пел",
+    "with": [],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2164s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2164s",
+     "time": "36:04",
+     "title": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 2,
+  "accompanied": 0,
+  "recorded": 1
  },
  {
   "title": "Последние бригантины",
@@ -47075,6 +48528,22 @@
   "note": "",
   "performances": [
    {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2446s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2446s",
+     "time": "40:46",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
+   },
+   {
     "date": "2023-11-25",
     "event": "«Споём вместе!» №138 «ТРИДЦАТЬ ЛЕТ – ЭТО ВРЕМЯ СВЕРШЕНИЙ…»",
     "role": "пел",
@@ -47109,9 +48578,9 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Посёлок турист",
@@ -47289,6 +48758,20 @@
     "recording": null
    },
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "1:40:22",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2015-03-14",
     "event": "«Споём вместе!» №74 «МИЛАЯ МОЯ»",
     "role": "пел",
@@ -47300,9 +48783,9 @@
     "recording": null
    }
   ],
-  "sang": 3,
+  "sang": 4,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "РАССКАЗ ТЕХНОЛОГА ПЕТУХОВА о своей встрече с делегатом форума стран Азии, Африки и Латинской Америки, которая состоялась 27 июля в кафе-мороженом в 17 часов 30 минут при искусственном освещении",
@@ -48048,6 +49531,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2015-08-23",
+    "event": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+     "time": "27:30",
+     "title": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2017-03-12",
     "event": "«Споём вместе!» №88 «СРЕДИ МИРОВ В МЕРЦАНИИ СВЕТИЛ…»",
     "role": "пел",
@@ -48060,9 +49557,9 @@
     "recording": null
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "стучит вода…» ТРИ МИНУТЫ ТИШИНЫ",
@@ -51798,6 +53295,22 @@
     }
    },
    {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Нателла Болтянская"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "11:04",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2017-05-25",
     "event": "Александр Костромин. 25.05.2017 ЦАП. 2-е отделение",
     "role": "пел",
@@ -51850,9 +53363,9 @@
     "recording": null
    }
   ],
-  "sang": 6,
+  "sang": 7,
   "accompanied": 0,
-  "recorded": 3
+  "recorded": 4
  },
  {
   "title": "Песня бременских",
@@ -52190,6 +53703,35 @@
   "recorded": 0
  },
  {
+  "title": "А когда умрёшь ты, милый мой дедочек",
+  "first_line": "А когда умрёшь ты, милый мой дедочек",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "13:22",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "А колокол охрип",
   "first_line": "",
   "music": [],
@@ -52448,6 +53990,35 @@
      "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=1200s",
      "time": "20:00",
      "title": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Багровая заря",
+  "first_line": "",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1800s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1800s",
+     "time": "30:00",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
      "approx": false
     }
    }
@@ -52909,6 +54480,35 @@
   "recorded": 1
  },
  {
+  "title": "В городе Понта-Делгада",
+  "first_line": "В городе Понта-Делгада",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "21:31",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "В городском саду",
   "first_line": "",
   "music": [],
@@ -52947,9 +54547,7 @@
     "date": "2024-02-15",
     "event": "Александр Костромин и Максим Кривошеев \"Безымянная авторская песня\", 15.02.2024, часть 2 (из 2)",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=378V-xw10_U&t=1650s",
     "recording": {
@@ -52963,9 +54561,7 @@
     "date": "2024-02-15",
     "event": "Александр Костромин и Максим Кривошеев \"Безымянная авторская песня\", 15.02.2024, часть 2 (из 2)",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=378V-xw10_U&t=1675s",
     "recording": {
@@ -53019,9 +54615,7 @@
     "date": "2024-02-15",
     "event": "Александр Костромин и Максим Кривошеев \"Безымянная авторская песня\", 15.02.2024, часть 1 (из 2)",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=8F739WG0VX8&t=4088s",
     "recording": {
@@ -53149,6 +54743,51 @@
   "recorded": 1
  },
  {
+  "title": "Вальс тридцать девятого года",
+  "first_line": "На земле, в небесах и на море",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "22:18",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "31:48",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 0,
+  "accompanied": 2,
+  "recorded": 2
+ },
+ {
   "title": "Весёлый флаг на мачте поднят",
   "first_line": "",
   "music": [],
@@ -53210,6 +54849,33 @@
      "url": "https://www.youtube.com/watch?v=rLosK7pomr0&t=433s",
      "time": "7:13",
      "title": "Александр и Наталья Костромины",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Ветер гонит стаи листьев по небу",
+  "first_line": "Ветер гонит стаи листьев по небу",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "47:13",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -53349,6 +55015,35 @@
   ],
   "sang": 1,
   "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Возвращайся, дружок, на Васильевский остров",
+  "first_line": "Если в сердце ожог",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "43:51",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 0,
+  "accompanied": 1,
   "recorded": 1
  },
  {
@@ -53622,6 +55317,33 @@
   "recorded": 1
  },
  {
+  "title": "Вчера была сосной",
+  "first_line": "Вчера была сосной",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "37:22",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "Выберу самое синее море",
   "first_line": "",
   "music": [],
@@ -53816,9 +55538,7 @@
     "date": null,
     "event": "РЕКА-2019. Мини-концерт Костромина и Матюшина.",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=TeaUblKBa-I&t=875s",
     "recording": {
@@ -53944,6 +55664,33 @@
   "recorded": 1
  },
  {
+  "title": "Господи, дай мне умереть",
+  "first_line": "Господи, дай мне умереть",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "20:38",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "Грачи прилетели",
   "first_line": "",
   "music": [],
@@ -53968,6 +55715,35 @@
   ],
   "sang": 1,
   "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Губернаторская власть",
+  "first_line": "Выделяться не старайся из черни",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "35:24",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 0,
+  "accompanied": 1,
   "recorded": 1
  },
  {
@@ -54170,6 +55946,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "26:38",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2024-02-15",
     "event": "Александр Костромин и Максим Кривошеев \"Безымянная авторская песня\", 15.02.2024, часть 2 (из 2)",
     "role": "пел",
@@ -54184,9 +55974,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Два деда",
@@ -54313,47 +56103,6 @@
   "recorded": 2
  },
  {
-  "title": "Дельфиния",
-  "first_line": "",
-  "music": [],
-  "lyrics": [],
-  "authors_source": "не установлены",
-  "note": "",
-  "performances": [
-   {
-    "date": null,
-    "event": "Александр Костромин, открытие сезона в Городском центре авторской песни (КСП).",
-    "role": "пел",
-    "with": [],
-    "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=GMebvaF1hJM&t=3043s",
-    "recording": {
-     "url": "https://www.youtube.com/watch?v=GMebvaF1hJM&t=3043s",
-     "time": "50:43",
-     "title": "Александр Костромин, открытие сезона в Городском центре авторской песни (КСП).",
-     "approx": false
-    }
-   },
-   {
-    "date": null,
-    "event": "Александр Костромин – «Юбилей (70) в кругу друзей»",
-    "role": "пел",
-    "with": [],
-    "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3212s",
-    "recording": {
-     "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3212s",
-     "time": "53:32",
-     "title": "Александр Костромин – «Юбилей (70) в кругу друзей»",
-     "approx": false
-    }
-   }
-  ],
-  "sang": 2,
-  "accompanied": 0,
-  "recorded": 2
- },
- {
   "title": "Детство",
   "first_line": "Всё мне мерещится поле с гречихою...",
   "music": [],
@@ -54381,6 +56130,78 @@
   "recorded": 1
  },
  {
+  "title": "Детство",
+  "first_line": "Оно вернулось вкусное, как сосульки с крыши",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:29:11",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Диалог с самим собой",
+  "first_line": "Дотла сожжено моё детство войною",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "42:22",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
+    "date": "2018-03-31",
+    "event": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-03-31-autorsong-2305.mp3",
+     "time": "17:57",
+     "title": "«Авторская песня» на «Эхе Москвы», 31.03.2018: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 1,
+  "recorded": 2
+ },
+ {
   "title": "«До Щукинской платформы...»",
   "first_line": "",
   "music": [],
@@ -54399,6 +56220,64 @@
      "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=4384s",
      "time": "1:13:04",
      "title": "Александр Костромин – «Юбилей (70) в кругу друзей»",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Дождь вечерний",
+  "first_line": "Дождь, дождь вечерний",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2019-02-15",
+    "event": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=1239s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=1239s",
+     "time": "20:39",
+     "title": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Дома без крыш",
+  "first_line": "Летняя ночь была, тёплая как зола",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "1:25:52",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -54534,6 +56413,33 @@
      "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=1567s",
      "time": "26:07",
      "title": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Друг, товарищ",
+  "first_line": "Друг, товарищ, где ты, где ты, где ты",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "31:14",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -54744,9 +56650,7 @@
     "date": "2024-06-27",
     "event": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=918s",
     "recording": {
@@ -54953,6 +56857,35 @@
   "recorded": 1
  },
  {
+  "title": "Закури, дорогой, закури",
+  "first_line": "",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "17:13",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "...залитый солнцем вокзальный перрон завтрашних дней",
   "first_line": "",
   "music": [],
@@ -55036,6 +56969,35 @@
   "recorded": 1
  },
  {
+  "title": "Зачем оставил я штормовку",
+  "first_line": "Зачем оставил я штормовку",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "18:06",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "Зелёное небо",
   "first_line": "",
   "music": [],
@@ -55076,9 +57038,7 @@
     "date": "2026-06-24",
     "event": "Александр Костромин, Наталья Быстрова - Закрытие сезона 2025-26 в ЦАП, часть 1 (из 2)",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=5rTAumXBRQg&t=2324s",
     "recording": {
@@ -55105,9 +57065,7 @@
     "date": "2023-09-14",
     "event": "Концерт Александра Костромина 14 сентября 2023г",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=ebvrquh1PDk&t=3623s",
     "recording": {
@@ -55710,11 +57668,27 @@
     "source": "программа «Споём вместе!»",
     "url": "https://www.ksp-msk.ru/page_487.html",
     "recording": null
+   },
+   {
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Нателла Болтянская"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "50:53",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 0
+  "recorded": 1
  },
  {
   "title": "Кепочка",
@@ -56055,6 +58029,62 @@
   "recorded": 1
  },
  {
+  "title": "Красный командир",
+  "first_line": "",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "51:32",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Лили Марлен",
+  "first_line": "Около казармы перед фонарём",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "39:32",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 0,
+  "accompanied": 1,
+  "recorded": 1
+ },
+ {
   "title": "Лишний вес",
   "first_line": "",
   "music": [],
@@ -56234,6 +58264,64 @@
   "recorded": 2
  },
  {
+  "title": "Любовь, стараясь удержать",
+  "first_line": "Любовь, стараясь удержать",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2016-11-26",
+    "event": "«Авторская песня» на «Эхе Москвы», 26.11.2016: Памяти Евгения Аграновича: Александр Костромин, Андрей Яновский",
+    "role": "пел",
+    "with": [
+     "Андрей Яновский"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-11-26-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-11-26-autorsong-2305.mp3",
+     "time": "9:16",
+     "title": "«Авторская песня» на «Эхе Москвы», 26.11.2016: Памяти Евгения Аграновича: Александр Костромин, Андрей Яновский",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Люси",
+  "first_line": "Он поздно проснулся, нашёл сигарету",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-01-17",
+    "event": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-01-17-autorsong-0008.mp3",
+     "time": "17:47",
+     "title": "«Авторская песня» на «Эхе Москвы», 17.01.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "Маленький Гном",
   "first_line": "",
   "music": [],
@@ -56261,6 +58349,51 @@
   "recorded": 1
  },
  {
+  "title": "Мама",
+  "first_line": "У прохожих на виду",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1862s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1862s",
+     "time": "31:02",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
+   },
+   {
+    "date": "2019-02-15",
+    "event": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=1610s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=-oN_Rc-GvzU&t=1610s",
+     "time": "26:50",
+     "title": "Вита Левинсон в ЦАП (15.02.2019) - 2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 2,
+  "accompanied": 0,
+  "recorded": 2
+ },
+ {
   "title": "Мартовский кот / Жил-был мартовский кот",
   "first_line": "",
   "music": [],
@@ -56272,9 +58405,7 @@
     "date": "2026-06-24",
     "event": "Александр Костромин, Наталья Быстрова - Закрытие сезона 2025-26 в ЦАП, часть 1 (из 2)",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=5rTAumXBRQg&t=4558s",
     "recording": {
@@ -56425,6 +58556,33 @@
   "recorded": 1
  },
  {
+  "title": "Минус тридцать, мороз не детский",
+  "first_line": "Минус тридцать, мороз не детский",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "37:55",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "Мичоан-Люли",
   "first_line": "Мичоан-Люли, Мичоан-Люли, солнечно-синий...",
   "music": [],
@@ -56526,6 +58684,33 @@
      "url": "https://www.youtube.com/watch?v=ZUY3pJ8kvi0&t=2400s",
      "time": "40:00",
      "title": "XXX Зимородок-2018. Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Мне снится старый друг",
+  "first_line": "Мне снится старый друг",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2015-08-23",
+    "event": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-08-23-autorsong-1706.mp3",
+     "time": "42:34",
+     "title": "«Авторская песня» на «Эхе Москвы», 23.08.2015: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -56725,33 +58910,6 @@
   "recorded": 1
  },
  {
-  "title": "Мы пойдём за белыми грибами в лес",
-  "first_line": "",
-  "music": [],
-  "lyrics": [],
-  "authors_source": "не установлены",
-  "note": "",
-  "performances": [
-   {
-    "date": "2024-06-27",
-    "event": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
-    "role": "пел",
-    "with": [],
-    "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2842s",
-    "recording": {
-     "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2842s",
-     "time": "47:22",
-     "title": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
-     "approx": false
-    }
-   }
-  ],
-  "sang": 1,
-  "accompanied": 0,
-  "recorded": 1
- },
- {
   "title": "Мы уходим на рассвете...",
   "first_line": "",
   "music": [],
@@ -56811,6 +58969,64 @@
      "url": "https://www.youtube.com/watch?v=E1xSi9MCqZA&t=4638s",
      "time": "1:17:18",
      "title": "Концерт Александра Костромина 15 сентября 2022г",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "На муромской дорожке сидел кузнечик маленький",
+  "first_line": "На муромской дорожке сидел кузнечик маленький",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "14:01",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "На последнюю пятёрку",
+  "first_line": "",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "14:27",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -56914,9 +59130,7 @@
     "date": "2023-06-22",
     "event": "Концерт Александра Костромина 22 июня 2023 г",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=CoXXPiDk-yo&t=6524s",
     "recording": {
@@ -56998,7 +59212,6 @@
     "event": "Концерт Александра Костромина 22 июня 2023 г",
     "role": "пел",
     "with": [
-     "КОСТРОМИН",
      "ДРУГОЙ"
     ],
     "source": "запись выступления",
@@ -57015,7 +59228,6 @@
     "event": "Александр Костромин, концерт в Московском Городском Центре Авторской Песни (КСП). Закрытие сезона.",
     "role": "пел",
     "with": [
-     "КОСТРОМИН",
      "ДРУГОЙ"
     ],
     "source": "запись выступления",
@@ -57114,6 +59326,47 @@
   "recorded": 1
  },
  {
+  "title": "Не шуми, океан, не пугай",
+  "first_line": "Не шуми, океан, не пугай",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "24:56",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
+    "date": "2018-07-28",
+    "event": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+     "time": "34:00",
+     "title": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 2,
+  "accompanied": 0,
+  "recorded": 2
+ },
+ {
   "title": "Неаполитанская песня кота Василия",
   "first_line": "Дорогая моя бабка, дай ты мне кусочек рыбки...",
   "music": [],
@@ -57177,6 +59430,33 @@
      "url": "https://www.youtube.com/watch?v=GMebvaF1hJM&t=10715s",
      "time": "2:58:35",
      "title": "Александр Костромин, открытие сезона в Городском центре авторской песни (КСП).",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Нет причин для тоски на свете",
+  "first_line": "Нет причин для тоски на свете",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2018-07-28",
+    "event": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+     "time": "39:10",
+     "title": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
      "approx": false
     }
    }
@@ -57471,9 +59751,7 @@
     "date": null,
     "event": "РЕКА-2019. Мини-концерт Костромина и Матюшина.",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=TeaUblKBa-I&t=688s",
     "recording": {
@@ -57513,6 +59791,35 @@
   ],
   "sang": 1,
   "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Опять тревожные ночи",
+  "first_line": "Опять тревожные ночи",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-03-18",
+    "event": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+    "role": "аккомпанировал",
+    "with": [
+     "Александр Городницкий"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2017-03-18-autorsong-2305.mp3",
+     "time": "6:05",
+     "title": "«Авторская песня» на «Эхе Москвы», 18.03.2017: Александр Городницкий, Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 0,
+  "accompanied": 1,
   "recorded": 1
  },
  {
@@ -57696,45 +60003,31 @@
   "recorded": 1
  },
  {
-  "title": "Острова в океане",
-  "first_line": "",
+  "title": "От зари до зари",
+  "first_line": "Где Варлаамий святой с золотой головой",
   "music": [],
   "lyrics": [],
   "authors_source": "не установлены",
   "note": "",
   "performances": [
    {
-    "date": null,
-    "event": "Александр Костромин – «Юбилей (70) в кругу друзей»",
+    "date": "2015-04-10",
+    "event": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
     "role": "пел",
     "with": [],
-    "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3623s",
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
     "recording": {
-     "url": "https://www.youtube.com/watch?v=z9-BZAaYsAg&t=3623s",
-     "time": "1:00:23",
-     "title": "Александр Костромин – «Юбилей (70) в кругу друзей»",
-     "approx": false
-    }
-   },
-   {
-    "date": "2023-06-22",
-    "event": "Концерт Александра Костромина 22 июня 2023 г",
-    "role": "пел",
-    "with": [],
-    "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=CoXXPiDk-yo&t=4492s",
-    "recording": {
-     "url": "https://www.youtube.com/watch?v=CoXXPiDk-yo&t=4492s",
-     "time": "1:14:52",
-     "title": "Концерт Александра Костромина 22 июня 2023 г",
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2015-04-10-autorsong-0008.mp3",
+     "time": "1:23:18",
+     "title": "«Авторская песня» на «Эхе Москвы», 10.04.2015: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
   ],
-  "sang": 2,
+  "sang": 1,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 1
  },
  {
   "title": "Ответ на записку",
@@ -57783,9 +60076,7 @@
     "date": null,
     "event": "РЕКА-2019. Мини-концерт Костромина и Матюшина.",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=TeaUblKBa-I&t=600s",
     "recording": {
@@ -58287,6 +60578,35 @@
   "recorded": 1
  },
  {
+  "title": "Песня об истине",
+  "first_line": "Ох, дым папирос, ох, дым папирос",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2018-07-28",
+    "event": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+    "role": "аккомпанировал",
+    "with": [
+     "Галина Крылова"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+     "time": "6:14",
+     "title": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 0,
+  "accompanied": 1,
+  "recorded": 1
+ },
+ {
   "title": "Песня привидений",
   "first_line": "Глянь, полночь...",
   "music": [],
@@ -58312,9 +60632,7 @@
     "date": "2022-05-26",
     "event": "Концерт Натальи Быстровой и Александра Костромина 26 мая 2022г",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=T7j4F-xneqQ&t=7484s",
     "recording": {
@@ -58513,6 +60831,33 @@
      "url": "https://www.youtube.com/watch?v=vUSPbfzhxdo&t=4086s",
      "time": "1:08:06",
      "title": "Концерт Александра Костромина 27 мая 2021 г",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Плещет в море волна ласковая",
+  "first_line": "Плещет в море волна ласковая",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2013-11-22",
+    "event": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2013-11-22-autorsong-0008.mp3",
+     "time": "1:06:40",
+     "title": "«Авторская песня» на «Эхе Москвы», 22.11.2013: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -58779,9 +61124,7 @@
     "date": "2024-06-27",
     "event": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
     "role": "пел",
-    "with": [
-     "КОСТРОМИН"
-    ],
+    "with": [],
     "source": "запись выступления",
     "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=689s",
     "recording": {
@@ -58923,6 +61266,64 @@
   "recorded": 1
  },
  {
+  "title": "Приглушает птичий гам",
+  "first_line": "Приглушает птичий гам, птичий гам",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-11-28",
+    "event": "Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=uc48ZSvnYoc&t=3167s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=uc48ZSvnYoc&t=3167s",
+     "time": "52:47",
+     "title": "Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Притомился мой конь",
+  "first_line": "Притомился мой конь",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1200s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1200s",
+     "time": "20:00",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "Причмула",
   "first_line": "",
   "music": [],
@@ -58962,7 +61363,6 @@
     "event": "Концерт Натальи Быстровой и Александра Костромина 26 мая 2022г",
     "role": "пел",
     "with": [
-     "КОСТРОМИН",
      "БЫСТРОВА"
     ],
     "source": "запись выступления",
@@ -59717,6 +62117,51 @@
   "recorded": 1
  },
  {
+  "title": "Скажи, скажи, мой брат",
+  "first_line": "Скажи, скажи, мой брат",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-11-28",
+    "event": "Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=uc48ZSvnYoc&t=3319s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=uc48ZSvnYoc&t=3319s",
+     "time": "55:19",
+     "title": "Вита Левинсон. 28.11.2014. ЦАП. 2-е отделение",
+     "approx": false
+    }
+   },
+   {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2226s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2226s",
+     "time": "37:06",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 2,
+  "accompanied": 0,
+  "recorded": 2
+ },
+ {
   "title": "Сказка",
   "first_line": "За синею-синею речкой...",
   "music": [],
@@ -60120,6 +62565,22 @@
   "note": "",
   "performances": [
    {
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+    "role": "пел",
+    "with": [
+     "Вита Левинсон"
+    ],
+    "source": "запись выступления",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1684s",
+    "recording": {
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=1684s",
+     "time": "28:04",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
+     "approx": false
+    }
+   },
+   {
     "date": "2026-06-24",
     "event": "Александр Костромин, Наталья Быстрова - Закрытие сезона 2025-26 в ЦАП, часть 1 (из 2)",
     "role": "пел",
@@ -60134,9 +62595,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Среди шумных расставаний городских",
@@ -60495,24 +62956,26 @@
   "recorded": 1
  },
  {
-  "title": "Только я пришёл из бани",
-  "first_line": "",
+  "title": "То, что мы зовём душой",
+  "first_line": "То, что мы зовём душой",
   "music": [],
   "lyrics": [],
   "authors_source": "не установлены",
   "note": "",
   "performances": [
    {
-    "date": "2024-06-27",
-    "event": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+    "date": "2017-11-02",
+    "event": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
     "role": "пел",
-    "with": [],
+    "with": [
+     "Вита Левинсон"
+    ],
     "source": "запись выступления",
-    "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2164s",
+    "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2044s",
     "recording": {
-     "url": "https://www.youtube.com/watch?v=XkTbqzrP-Xg&t=2164s",
-     "time": "36:04",
-     "title": "Александр Костромин, ЦАП, 27.06.2024,  2 отделение",
+     "url": "https://www.youtube.com/watch?v=pet8DM-Vcfo&t=2044s",
+     "time": "34:04",
+     "title": "Вита Левинсон 02.11.2017. ЦАП 2 отделение",
      "approx": false
     }
    }
@@ -60659,6 +63122,33 @@
   "recorded": 1
  },
  {
+  "title": "Тюк-тюк, мне тикает падение",
+  "first_line": "Тюк-тюк, мне тикает падение, милая моя",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2016-06-11",
+    "event": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2016-06-11-autorsong-2305.mp3",
+     "time": "20:26",
+     "title": "«Авторская песня» на «Эхе Москвы», 11.06.2016: Александр Костромин",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
   "title": "У ней следы проказы на руках",
   "first_line": "",
   "music": [],
@@ -60781,7 +63271,6 @@
     "event": "РЕКА-2019. Мини-концерт Костромина и Матюшина.",
     "role": "пел",
     "with": [
-     "КОСТРОМИН",
      "МАТЮШИН"
     ],
     "source": "запись выступления",
@@ -60917,6 +63406,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2018-07-28",
+    "event": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/files/snd/2018-07-28-autorsong-2307.mp3",
+     "time": "12:02",
+     "title": "«Авторская песня» на «Эхе Москвы», 28.07.2018: Галина Крылова, Александр Костромин, Виктор Юровский",
+     "approx": false
+    }
+   },
+   {
     "date": "2022-09-15",
     "event": "Концерт Александра Костромина 15 сентября 2022г",
     "role": "пел",
@@ -60945,9 +63448,9 @@
     }
    }
   ],
-  "sang": 2,
+  "sang": 3,
   "accompanied": 0,
-  "recorded": 2
+  "recorded": 3
  },
  {
   "title": "Цыган-Маша",
@@ -61078,6 +63581,35 @@
      "url": "https://www.youtube.com/watch?v=vUSPbfzhxdo&t=2994s",
      "time": "49:54",
      "title": "Концерт Александра Костромина 27 мая 2021 г",
+     "approx": false
+    }
+   }
+  ],
+  "sang": 1,
+  "accompanied": 0,
+  "recorded": 1
+ },
+ {
+  "title": "Что же мне делать, женщинов нету",
+  "first_line": "Что же мне делать, женщинов нету",
+  "music": [],
+  "lyrics": [],
+  "authors_source": "не установлены",
+  "note": "",
+  "performances": [
+   {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [
+     "Игорь Каримов"
+    ],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "15:13",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
      "approx": false
     }
    }
@@ -61340,6 +63872,20 @@
   "note": "",
   "performances": [
    {
+    "date": "2014-08-15",
+    "event": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+    "role": "пел",
+    "with": [],
+    "source": "радиопередача",
+    "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+    "recording": {
+     "url": "https://s.echofm.online/snd/ugc/s3/snd/2014-08-15-autorsong-0006.mp3",
+     "time": "30:36",
+     "title": "«Авторская песня» на «Эхе Москвы», 15.08.2014: Игорь Каримов, Александр Костромин",
+     "approx": false
+    }
+   },
+   {
     "date": "2023-06-22",
     "event": "Концерт Александра Костромина 22 июня 2023 г",
     "role": "пел",
@@ -61354,9 +63900,9 @@
     }
    }
   ],
-  "sang": 1,
+  "sang": 2,
   "accompanied": 0,
-  "recorded": 1
+  "recorded": 2
  },
  {
   "title": "Я влюблен в шофершу крепко, робко",

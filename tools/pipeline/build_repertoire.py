@@ -29,6 +29,7 @@
 
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -40,7 +41,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 CACHE = DATA / "repertoire_cache"
 OUT = DATA / "repertoire.json"
-MODEL = "gemini-3.8-flash-high"
+PARSED = DATA / "repertoire_parsed.json"  # разобранные упоминания песен
+MODEL = os.environ.get("REPERTOIRE_MODEL", "gemini-4-hydrogen-high")
 BATCH = 40
 WORKERS = 4
 
@@ -148,31 +150,65 @@ def from_setlists() -> list[dict]:
     return out
 
 
+RADIO_NAMES = {"карим": "Игорь Каримов", "болтянск": "Нателла Болтянская", "городницк": "Александр Городницкий",
+               "яновск": "Андрей Яновский", "быстров": "Наталья Быстрова", "крылов": "Галина Крылова"}
+
+
+def radio_continuation(raw: str, sec: int, prev: tuple | None, speech: bool) -> bool:
+    """Та же песня, что и в предыдущей строке: расшифровка идёт кусками по 10 минут, и песня на стыке
+    записана дважды; длинные песни иногда размечены как «продолжение»/«окончание» или повтором названия."""
+    if prev is None:
+        return False
+    if sec % 600 == 0 and not speech:
+        return True
+    if re.search(r"продолжение|окончание|фрагмент песни", raw, re.I) or re.match(r"\W*(\.\.\.|…)", raw):
+        return True
+    names = lambda x: {norm(q) for q in re.findall(r"«([^«»]{5,})»", x)}  # noqa: E731
+    return sec - prev[1] < 360 and bool(names(raw) & names(prev[0]))
+
+
 def from_transcripts(catalog: dict, radio: bool = False) -> list[dict]:
     """radio=False — видеозаписи, True — радиопередачи (echo-*): у них ссылка на mp3, без перехода к минуте."""
     out = []
     for path in sorted((DATA / "video" / "transcripts").glob("*.md")):
         if path.stem in DUPLICATE_VIDEOS or path.stem.startswith("echo-") != radio:
             continue
-        lines = path.read_text(encoding="utf-8").splitlines()
+        text = path.read_text(encoding="utf-8")
+        if radio and ("ЧАСТИЧНО" in text[:600] or "сверено" in text[:600]):
+            continue  # передачи — только после полной расшифровки и сверки, как и в архиве
+        lines = text.splitlines()
         title = lines[0].lstrip("# ").strip()
         v = catalog.get(path.stem, {})
         date = event_date(title) or event_date(v.get("description") or "")
+        prev, speech = None, False
         for line in lines:
             m = re.match(r"^\[(\d\d):(\d\d):(\d\d)\]\s*\[ПЕСНЯ:\s*(.+?)\]\s*$", line.strip())
             if not m:
+                speech = speech or bool(re.match(r"^\[[\d:]+\]\s*[^\[\s]", line))
                 continue
             raw = m.group(4)
+            if radio:
+                at = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + int(m.group(3))
+                same = radio_continuation(raw, at, prev, speech)
+                prev, speech = (raw, at), False
+                if same:
+                    continue
             performer = raw.rsplit(";", 1)[1] if ";" in raw else ""
             role = "пел"
             if "костромин" not in performer.lower():
                 # в студии Городницкому аккомпанировал он
-                if not (radio and "городницк" in performer.lower() and "запис" not in raw.lower()):
+                if not (radio and re.match(r"\W*(поёт|поют)?\s*(Александр\s+)?Городницк", performer, re.I)
+                        and "запис" not in raw.lower()):
                     continue
                 role = "аккомпанировал"
+            elif re.search(r"(гитара|аккомпан\w*)\W*(Александр\s+)?Костромин", performer, re.I):
+                role = "аккомпанировал"
             sec = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + int(m.group(3))
-            others = [x.strip() for x in re.split(r",| и |поют|поёт", performer)
-                      if x.strip() and "остромин" not in x and x.strip().lower() not in ("зал", "")]
+            others = [re.sub(r"^подпева\w+\s+", "", x.strip()) for x in re.split(r",| и |поют|поёт", performer)]
+            others = ["Вита Левинсон" if x.lower() == "левинсон" else x for x in others
+                      if x and "костромин" not in x.lower() and x.lower() != "зал"]
+            if radio:
+                others = [full for part, full in RADIO_NAMES.items() if part in performer.lower()]
             url = (next(l.strip() for l in lines[1:4] if l.startswith("http")) if radio
                    else f"https://www.youtube.com/watch?v={path.stem}&t={sec}s")
             out.append({"raw": raw.rsplit(";", 1)[0], "source": "радиопередача" if radio else "запись выступления",
@@ -215,7 +251,7 @@ ALBUM = [  # «Синяя лодка», студия «Остров», 2003: н�
     ("Дельфиния", "М", ""), ("Синяя лодка", "Сергей Чистиков", "Белла Ахмадулина"),
     ("Мелодия в ритме лодки", "К", ""), ("Острова в океане", "Г", ""), ("Моряк, покрепче вяжи узлы", "Г", ""),
     ("Баллада об относительности возраста", "Ан", ""),
-    ("Песня об органисте, который в концерте Аллы Соленковой заполнял паузы, пока певица отдыхала", "Ан", ""),
+    ("Органист", "Ан", ""),
     ("Менуэт", "М", ""), ("Звук шагов", "Ан", ""), ("Только я пришёл из бани...", "Ад", ""), ("Карнавал", "Ад", ""),
     ("Большая апрельская баллада", "Ан", ""), ("Мы пойдём за белыми грибами в лес...", "З", ""),
     ("Романс Арлекина", "К", "Иосиф Бродский"), ("33-й трамвай", "Ст", "Александр Радковский"),
@@ -516,12 +552,21 @@ def main():
                  authors_source="источник" if m["authors_raw"] else "")
 
     # 2. упоминания без структуры — разбор моделью
-    for i, m in enumerate(loose):
-        m["id"] = i
-    parsed = batched(PARSE_PROMPT, PARSE_SCHEMA, loose, lambda r: f"{r['id']}: {r['raw']}  [{r['source']}]")
+    #    уже разобранные лежат в PARSED («источник|упоминание»), модель спрашиваем только о новых
+    known = json.loads(PARSED.read_text(encoding="utf-8")) if PARSED.exists() else {}
+    key_of = lambda m: f"{m['source']}|{m['raw']}"  # noqa: E731
+    fresh = [{"id": i, "key": k, **m} for i, (k, m) in
+             enumerate({key_of(m): m for m in loose if key_of(m) not in known}.items())]
+    print(f"  упоминаний без разбора (к модели): {len(fresh)}")
+    answers = batched(PARSE_PROMPT, PARSE_SCHEMA, fresh, lambda r: f"{r['id']}: {r['raw']}  [{r['source']}]")
+    for r in fresh:
+        if r["id"] in answers:
+            known[r["key"]] = {k: v for k, v in answers[r["id"]].items() if k != "id"}
+    if fresh:
+        PARSED.write_text(json.dumps(known, ensure_ascii=False, indent=0), encoding="utf-8")
     loose_songs = []
     for m in loose:
-        p = parsed.get(m["id"])
+        p = known.get(key_of(m))
         if p and p["is_song"]:
             loose_songs.append({**m, "title": p["title"], "first_line": p["first_line"], "music": p["music"],
                                 "lyrics": p["lyrics"], "note": "", "authors_source": "модель" if (p["music"] or p["lyrics"]) else ""})
@@ -569,6 +614,7 @@ def main():
     songs = []
     for key, ms in groups.items():
         src = [m for m in ms if m.get("authors_source") == "источник" and (m["music"] or m["lyrics"])]
+        src = src or [m for m in ms if m.get("authors_source") == "альбом"]
         pool = src or [m for m in ms if m["music"] or m["lyrics"]]
         best = Counter((tuple(m["music"]), tuple(m["lyrics"])) for m in pool).most_common(1)
         music, lyrics = (list(best[0][0][0]), list(best[0][0][1])) if best else ([], [])
