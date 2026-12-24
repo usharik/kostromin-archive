@@ -272,6 +272,40 @@ def from_album() -> list[dict]:
     return out
 
 
+NOT_A_SONG = re.compile(r"^(Рассказ про историю песни|Александр Костромин\. О )")  # рассказы в программах и треклистах
+
+
+def merge_same(groups: dict) -> int:
+    """Сводит записи одной песни, разошедшиеся из-за длины первой строки, опечатки или отсутствия автора.
+    Список просмотрен вручную: data/repertoire_same.json — группы пар [название, первая строка]."""
+    path = DATA / "repertoire_same.json"
+    n = 0
+    for same in json.loads(path.read_text(encoding="utf-8")) if path.exists() else []:
+        keys = []
+        for title, line in same:
+            hits = [k for k, ms in groups.items() if any(m["title"] == title for m in ms)
+                    and (any(m["first_line"] == line for m in ms) if line else not any(m["first_line"] for m in ms))]
+            keys += [k for k in hits if k not in keys]
+        for k in keys[1:]:
+            groups[keys[0]] += groups.pop(k)
+            n += 1
+    return n
+
+
+def drop_continuations(ms: list[dict]) -> list[dict]:
+    """Одна песня в одной записи с разрывом меньше 6 минут — это продолжение, а не второе исполнение."""
+    out, last = [], {}
+    for m in ms:
+        at = re.search(r"v=([\w-]{11})&t=(\d+)s", (m.get("recording") or {}).get("url", ""))
+        if at and m["source"] == "запись выступления":
+            sec = int(at.group(2))
+            if any(abs(sec - t) < 360 for t in last.get(at.group(1), [])):
+                continue
+            last.setdefault(at.group(1), []).append(sec)
+        out.append(m)
+    return out
+
+
 def apply_time_fixes(perfs: list[dict]) -> int:
     """Проверенное по звуку начало песни вместо времени из разметки или расшифровки."""
     path = DATA / "video" / "time_fixes.json"
@@ -569,9 +603,11 @@ def main():
         p = known.get(key_of(m))
         if p and p["is_song"]:
             loose_songs.append({**m, "title": p["title"], "first_line": p["first_line"], "music": p["music"],
-                                "lyrics": p["lyrics"], "note": "", "authors_source": "модель" if (p["music"] or p["lyrics"]) else ""})
+                                "lyrics": p["lyrics"], "note": "", "remark": p.get("remark", ""),
+                                "authors_source": p.get("src", "модель") if (p["music"] or p["lyrics"]) else ""})
 
     loose_songs += from_album()
+    structured = [m for m in structured if not NOT_A_SONG.match(m["title"])]
     print(f"  уточнено начало песни по звуку: {apply_time_fixes(structured + loose_songs)}")
 
     # 3. сведение: ключ — первая строка, иначе название
@@ -599,6 +635,10 @@ def main():
             if target in groups:
                 groups[target] += groups.pop(key)
 
+    print(f"  сведено повторных записей одной песни: {merge_same(groups)}")
+    for key in groups:
+        groups[key] = drop_continuations(groups[key])
+
     for key, ms in groups.items():  # одно исполнение и в программе, и в записи — оставляем программу
         dated = {m["date"]: m for m in ms if m.get("authors_source") == "источник" or m["source"].startswith(("программа", "треклист"))}
         keep = []
@@ -614,7 +654,8 @@ def main():
     songs = []
     for key, ms in groups.items():
         src = [m for m in ms if m.get("authors_source") == "источник" and (m["music"] or m["lyrics"])]
-        src = src or [m for m in ms if m.get("authors_source") == "альбом"]
+        src = src or [m for m in ms if m.get("authors_source") == "альбом"] \
+            or [m for m in ms if m.get("authors_source") == "эфир"]
         pool = src or [m for m in ms if m["music"] or m["lyrics"]]
         best = Counter((tuple(m["music"]), tuple(m["lyrics"])) for m in pool).most_common(1)
         music, lyrics = (list(best[0][0][0]), list(best[0][0][1])) if best else ([], [])
@@ -629,7 +670,7 @@ def main():
             "title": titles.most_common(1)[0][0] if titles else "",
             "first_line": lines.most_common(1)[0][0] if lines else "",
             "music": music, "lyrics": lyrics,
-            "authors_source": "источник" if src else ("модель" if pool else "не установлены"),
+            "authors_source": ("эфир" if src[0]["authors_source"] == "эфир" else "источник") if src else ("модель" if pool else "не установлены"),
             "note": next((m["note"] for m in ms if m.get("note")), ""),
             "performances": perf,
             "sang": sum(p["role"] == "пел" for p in perf),
