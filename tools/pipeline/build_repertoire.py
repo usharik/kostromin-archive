@@ -161,6 +161,8 @@ def radio_continuation(raw: str, sec: int, prev: tuple | None, speech: bool) -> 
         return False
     if sec % 600 == 0 and not speech:
         return True
+    if sec - prev[1] < 360 and raw.rsplit(";", 1)[0] == prev[0].rsplit(";", 1)[0]:
+        return True  # запнулись и начали заново
     if re.search(r"продолжение|окончание|фрагмент песни", raw, re.I) or re.match(r"\W*(\.\.\.|…)", raw):
         return True
     names = lambda x: {norm(q) for q in re.findall(r"«([^«»]{5,})»", x)}  # noqa: E731
