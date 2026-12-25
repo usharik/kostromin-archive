@@ -235,6 +235,21 @@ def without_private(vid: str, line: str) -> str:
     return line
 
 
+def without_poems(vid: str, text: str) -> str:
+    """Стихи, прочитанные целиком, в архив не выкладываются: вместо них — пометка с первой строкой.
+    Список — data/poems.json: [запись, начало, конец, первая строка]; null — окончание уже отмеченного."""
+    path = DATA / "poems.json"
+    flex = lambda x: r"[\s/]+".join(re.escape(w) for w in x.replace("/", " ").split())  # noqa: E731
+    for v, start, end, first in json.loads(path.read_text(encoding="utf-8")) if path.exists() else []:
+        if v != vid:
+            continue
+        mark = f"[читает стихотворение «{first}…»; текст не приводится]" if first else "[окончание стихотворения]"
+        text, n = re.subn(flex(start) + r".*?" + flex(end), lambda _: mark, text, count=1, flags=re.S | re.I)
+        if not n:
+            raise SystemExit(f"poems.json: не найдено в {vid}: {start}")
+    return text
+
+
 def talk_sources() -> list[Path]:
     """Для каждой записи — новая расшифровка (10-минутные фрагменты, сверка с записью), если она готова
     полностью; иначе пока прежняя (transcripts_v1). Прежние заменяются по мере готовности новых."""
@@ -287,6 +302,7 @@ def export_talks(out: Path) -> list[dict]:
             note += f"\n\n*Расшифровка не закончена: готово {partial.group(1)} из {partial.group(2)} фрагментов.*"
         out_path = out / "texts" / "talks" / f"{date or uploaded or '0000-00-00'}_{path.stem}_{slug(title)}.md"
         transcript = "\n\n".join(without_private(path.stem, l) for l in lines[header_end:] if l.strip())
+        transcript = without_poems(path.stem, transcript)
         write_doc(out_path, meta, note + "\n\n" + transcript)
         index.append({**meta, "path": out_path.relative_to(out).as_posix()})
     return index
