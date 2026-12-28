@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 sys.path.insert(0, str(ROOT / "pipeline"))
 from build_corpus import DUPLICATE_VIDEOS  # noqa: E402
+from people import export_people  # noqa: E402
 from site_authorship import DUPLICATES, authorship, clean_trash, proofread  # noqa: E402
 
 MONTHS = {m: i for i, m in enumerate(
@@ -499,6 +500,8 @@ def write_llms_txt(out: Path, index: list[dict]):
             lines += ["- [Портрет: биография, манера, взгляды](persona/portrait.md)"]
             if (out / "texts" / "repertoire.md").exists():
                 lines.append("- [Песни в его исполнении](texts/repertoire.md)")
+            if (out / "people" / "README.md").exists():
+                lines.append("- [Люди вокруг него: кто есть кто, связь с ним, кого легко перепутать](people/README.md)")
             if (out / "bard-wiki" / "README.md").exists():
                 lines.append("- [Статья на Бард-Вики и её версии](bard-wiki/README.md)")
         else:
@@ -521,6 +524,7 @@ def main():
     export_persona(out)
     export_repertoire(out)
     export_wiki(out)
+    export_people(out)  # после текстов: каждая цитата ищется в выгруженных документах
     write_llms_txt(out, index)
     (out / "texts" / "index.jsonl").write_text(
         "".join(json.dumps(i, ensure_ascii=False) + "\n" for i in index), encoding="utf-8")

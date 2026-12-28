@@ -4,8 +4,7 @@
 
 | Файл | Что это |
 |---|---|
-| [article.wiki](article.wiki) | Опубликованный текст: версия 42993 от 2026-12-22 |
-| [draft.wiki](draft.wiki) | Подготовленная дополненная версия, **на вики ещё не сохранена** |
+| [article.wiki](article.wiki) | Опубликованный текст: версия 43064 от 2026-12-28 |
 | [performances.md](performances.md) | Готовые блоки исполнений для страниц песен |
 | [versions/](versions) | Все версии статьи, по файлу на версию |
 
@@ -13,6 +12,11 @@
 
 | Дата | Версия | Знаков | Пояснение | Ссылки |
 |---|---|---|---|---|
+| 2026-12-28 | [43064](versions/2026-12-28_43064.wiki) | 28095 | ссылки на страницы Ирины Левинзон и Виктора Луферова | [на вики](https://bard-wiki.net/index.php?oldid=43064) [что изменилось](https://bard-wiki.net/index.php?diff=43064) |
+| 2026-12-28 | [43063](versions/2026-12-28_43063.wiki) | 28035 | исправлено имя: Анатолий Азаров (заметил Виктор Юровский); добавлен источник | [на вики](https://bard-wiki.net/index.php?oldid=43063) [что изменилось](https://bard-wiki.net/index.php?diff=43063) |
+| 2026-12-25 | [43024](versions/2026-12-25_43024.wiki) | 27893 |  | [на вики](https://bard-wiki.net/index.php?oldid=43024) [что изменилось](https://bard-wiki.net/index.php?diff=43024) |
+| 2026-12-25 | [43023](versions/2026-12-25_43023.wiki) | 27893 |  | [на вики](https://bard-wiki.net/index.php?oldid=43023) [что изменилось](https://bard-wiki.net/index.php?diff=43023) |
+| 2026-12-24 | [43008](versions/2026-12-24_43008.wiki) | 27459 |  | [на вики](https://bard-wiki.net/index.php?oldid=43008) [что изменилось](https://bard-wiki.net/index.php?diff=43008) |
 | 2026-12-22 | [42993](versions/2026-12-22_42993.wiki) | 14795 | исправлена опечатка | [на вики](https://bard-wiki.net/index.php?oldid=42993) [что изменилось](https://bard-wiki.net/index.php?diff=42993) |
 | 2026-12-22 | [42992](versions/2026-12-22_42992.wiki) | 14795 | уточнено место рождения | [на вики](https://bard-wiki.net/index.php?oldid=42992) [что изменилось](https://bard-wiki.net/index.php?diff=42992) |
 | 2026-12-22 | [42988](versions/2026-12-22_42988.wiki) | 14816 | рассказ о работе с Витой Левинсон, записи их концертов | [на вики](https://bard-wiki.net/index.php?oldid=42988) [что изменилось](https://bard-wiki.net/index.php?diff=42988) |
